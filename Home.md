@@ -1,1 +1,8 @@
-Welcome to the -201920_MISO4208 wiki!
+**Nombre del grupo:** Vulkano
+
+
+**Integrantes:**
+* Carlos Blanco
+* Rafael Bermudez
+* Fabian Laverde
+* Alejandra Sabogal
