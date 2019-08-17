@@ -2,7 +2,7 @@
 
 <h1>Contenido</h1>
 <ul>
-    <li><a href="">Bitácora</a></li>
+    <li><a href="https://bit.ly/2MkxsC9">Bitácora</a></li>
     <li><a href="https://bit.ly/2KGF9k1">Pruebas Exploratorias</a></li>
 </ul>
 
