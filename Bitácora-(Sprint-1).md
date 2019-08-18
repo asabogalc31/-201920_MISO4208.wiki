@@ -3,13 +3,14 @@
 
 <p>
     Después de revisar el listado de aplicaciones sugeridas, el equipo decidió seleccionar las siguientes aplicaciones:
-
+    <ul>
    <img src="https://img.icons8.com/offices/16/000000/security-checked.png"><span> Prestashop-> </span> <a href= "https://github.com/PrestaShop/PrestaShop.git">https://github.com/PrestaShop/PrestaShop.git</a>
 <br>
     <img src="https://img.icons8.com/offices/16/000000/security-checked.png"><span> GNU cash-> <a href="https://github.com/codinguser/gnucash-android">https://github.com/codinguser/gnucash-android</a></span>
     <br>
     <img src="https://img.icons8.com/offices/16/000000/security-checked.png"><span> Loop Habit Tracke-> <a href="https://github.com/iSoron/uhabits">https://github.com/iSoron/uhabits</a></span>
 </p>
+    </ul>
 
 <p>A continuación se realiza una breve descripción de cada una de ellas:</p>
 
@@ -49,12 +50,12 @@ Se asigna un equipo de 4 desarrolladores para la ejecución de pruebas, un repos
 </li>
 
 </ul>
-    <br><br>
-    <h3><img src="https://img.icons8.com/offices/16/000000/warning-shield.png"> Inconvenientes <img src="https://img.icons8.com/offices/16/000000/warning-shield.png"><h3>
+    <h3>Inconvenientes<h3>
 <p>
     <ul>
-    <li>La aplicación HomeTap User Android no se encuentra disponible. Al abrir el link <a href"https://github.com/js-acevedo10/HomeTap-User-Android">HomeTap-User-Android</a> se visualiza error 404.</li>
-    <li>Con la aplicación  <a href"https://github.com/mantisbt/mantisbt">Mantisbt </a>tuvimos problemas de instalación, debido a inconvenientes con los archivos de instalación y la base de datos. Debido a esto cambiamos de aplicación web.</li>
+    <img src="https://img.icons8.com/offices/16/000000/warning-shield.png"><span> La aplicación HomeTap User Android no se encuentra disponible. Al abrir el link <a href"https://github.com/js-acevedo10/HomeTap-User-Android">HomeTap-User-Android</a> se visualiza error 404.</span>
+<br>
+     <img src="https://img.icons8.com/offices/16/000000/warning-shield.png"><span> Con la aplicación  <a href"https://github.com/mantisbt/mantisbt">Mantisbt </a>tuvimos problemas de instalación, debido a inconvenientes con los archivos de instalación y la base de datos. Debido a esto cambiamos de aplicación web.</span>
     </ul>
 <p>
 
