@@ -54,7 +54,7 @@ Se asigna un equipo de 4 desarrolladores para la ejecución de pruebas, un repos
 <p>
     <ul>
     <li>La aplicación HomeTap User Android no se encuentra disponible. Al abrir el link <a href"https://github.com/js-acevedo10/HomeTap-User-Android">HomeTap-User-Android</a> se visualiza error 404.</li>
-    <li>Con la aplicación  <a href"https://github.com/mantisbt/mantisbt">Mantisbt </a>tuvimos problemas de instalación.</li>
+    <li>Con la aplicación  <a href"https://github.com/mantisbt/mantisbt">Mantisbt </a>tuvimos problemas de instalación, debido a problemas con los archivos de instalación y la base de datos.</li>
     </ul>
 <p>
 
