@@ -1,4 +1,5 @@
 <h1>18 Agosto</h1>
+<span><b><u>Tiempo invertido por integrante:</u></b> 8 horas</span>
 <h3>Descripción de las aplicaciones seleccionadas</h3>
 
 <p>
