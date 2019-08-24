@@ -15,7 +15,7 @@
             </li>
             <li><h3>Tiempo disponible para pruebas</h3>
               <p>
-                 42 horas equivalentes al 80% del tiempo total disponible (56 horas) por persona para el desarrollo de las pruebas de esta aplicación.
+                 9 horas equivalentes al 75% del tiempo total disponible (12 horas) por persona, para el desarrollo de las pruebas de esta aplicación en el Sprint 1. 
               </p>
             </li>
             <li><h3>¿Cobertura o densidad de defectos?</h3>
@@ -93,7 +93,7 @@
             </li>
             <li><h3>Tiempo disponible para pruebas</h3>
               <p>
-                 42 horas equivalentes al 80% del tiempo total disponible (56 horas) por persona para el desarrollo de las pruebas de esta aplicación.
+                 9 horas equivalentes al 75% del tiempo total disponible (12 horas) por persona, para el desarrollo de las pruebas de esta aplicación en el Sprint 1. 
               </p>
             </li>
             <li><h3>¿Cobertura o densidad de defectos?</h3>
@@ -153,28 +153,28 @@
     </li>
     <li><h2>Contexto de ejecución</h2>
         <ul>
-            <li>Presupuesto de pruebas
+            <li><h3>Presupuesto de pruebas</h3>
                 <ul>
                     <li>4 máquinas virtuales Linux Ubuntu 16.04</li>
                     <li>3 horas por cada integrante del equipo</li>
                 </ul>
             </li>
-            <li>Tiempo disponible para pruebas
+            <li><h3>Tiempo disponible para pruebas</h3>
               <p>
-                 42 horas equivalentes al 80% del tiempo total disponible (56 horas) por persona para el desarrollo de las pruebas de esta aplicación.
+                 9 horas equivalentes al 75% del tiempo total disponible (12 horas) por persona, para el desarrollo de las pruebas de esta aplicación en el Sprint 1. 
               </p>
             </li>
-            <li>¿Cobertura o densidad de defectos?
+            <li><h3>¿Cobertura o densidad de defectos?</h3>
               <p>
                  Para el Sprint 1 el equipo tiene como enfoque la realización de las pruebas manuales con el fin de adquirir conocimiento de la aplicación.
               </p>
             </li>
-            <li>Enfoque
+            <li><h3>Enfoque</h3>
               <p>
                  Dado que el producto ya existe y está completo, el equipo se va a enfocar en entender cómo funciona la aplicación y cuál es la manera en la cual el usuario interactúa con la aplicación. Por lo anterior, para el Sprint 1 el equipo va a tener un enfoque funcional en las pruebas del producto.
               </p>
             </li>
-            <li>Contexto de uso
+            <li><h3>Contexto de uso</h3>
               <p>
                   La aplicación está dirigida a personas que  desean crear buenos hábitos y quieren hacer seguimiento de su progreso a lo largo del tiempo. Permite establecer recordatorios de actividades que se repiten cada cierto tiempo (hábitos) y llevar un control estadístico de su cumplimiento.
               </p>
@@ -186,6 +186,15 @@
         <ul>
     </li>
     <li><h2>Funcionalidades a probar</h2>
+        <ul>
+            <li>Activación de modo nocturno</li>
+            <li>Creación de un hábito</li>
+            <li>Marcar el día de un hábito como “hecho”</li>
+            <li>Comprobar el estado del motor estadístico</li>
+            <li>Consultar las estadísticas de un hábito</li>
+            <li>Editar un hábito</li>
+            <li>Exportar información de un hábito</li>
+        </ul>
     </li>
     <li><h2>Tipos y niveles de pruebas</h2>
         <ul>
