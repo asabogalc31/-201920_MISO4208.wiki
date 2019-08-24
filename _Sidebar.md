@@ -5,6 +5,7 @@
         <ol>
                 <li><a href="https://bit.ly/2MkxsC9">Bitácora</a></li>
                 <li><a href="https://bit.ly/2ZmgWrf">Estructura de pruebas</a></li>
+                <li><a href="https://bit.ly/2ziWokC">Arquitectura</a></li>
         </ol>    
     </li>
     <li><a href="https://bit.ly/2NbA6cQ">Sprint 2</a></li>
