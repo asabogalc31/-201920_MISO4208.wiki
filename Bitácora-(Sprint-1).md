@@ -61,8 +61,36 @@ Se asigna un equipo de 4 desarrolladores para la ejecución de pruebas, un repos
 <p>
 
 ***
-<h1>25 Agosto</h1>
-<p></p>
+<h1>25 de Agosto</h1>
+<span><b><u>Tiempo invertido por integrante:</u></b> 3 horas</span>
+<h3>Descripción de las aplicaciones seleccionadas</h3>
+
+<p>
+    Después de revisar el listado de aplicaciones sugeridas, el equipo decidió seleccionar las siguientes aplicaciones:
+    <ul>
+   <img src="https://img.icons8.com/offices/16/000000/security-checked.png"><span> Prestashop-> </span> <a href= "https://github.com/PrestaShop/PrestaShop.git">https://github.com/PrestaShop/PrestaShop.git</a>
+<br>
+    <img src="https://img.icons8.com/offices/16/000000/security-checked.png"><span> GNU cash-> <a href="https://github.com/codinguser/gnucash-android">https://github.com/codinguser/gnucash-android</a></span>
+    <br>
+    <img src="https://img.icons8.com/offices/16/000000/security-checked.png"><span> Loop Habit Tracke-> <a href="https://github.com/iSoron/uhabits">https://github.com/iSoron/uhabits</a></span>
+</p>
+    </ul>
+
+<p>A continuación se realiza una breve descripción de cada una de ellas:</p>
+
+<ul>
+<li><h3>Estrategia de pruebas</h3>
+    <p>Se definió la estrategia de pruebas para los aplicativos seleccionados (PrestaShop, GNUCash, Loop Habit Tracke.</p>
+	<p>En el siguiente link encontrará el documento asociado a la estrategia de pruebas: </p>
+	<p>https://bit.ly/2Zlnen3</p>
+</li>
+
+
+</ul>
+    <h3>Inconvenientes<h3>
+<p>
+ Ningún inconveniente presentado durante esta semana.
+<p>
 
 ***
 <h1>1 Septiembre</h1>
