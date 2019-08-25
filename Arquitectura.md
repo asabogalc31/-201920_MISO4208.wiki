@@ -64,31 +64,31 @@
           </tr>
           <tr>
             <td>HU1</td>
-            <td></td>
+            <td>Como usuario de la aplicación, quiero que esta tenga un modo nocturno, para tener una experiencia más amigable con mi visión </td>
           </tr>
           <tr>
             <td>HU2</td>
-            <td></td>
+            <td>Como usuario de la aplicación, quiero poder crear un hábito para iniciar el proceso de seguimiento sobre el mismo</td>
           </tr>
           <tr>
             <td>HU3</td>
-            <td></td>
+            <td>Como usuario de la aplicación, quiero marcar el día de un hábito como hecho, para poder registrar que he cumplido con mi objetivo personal de convertir una acción concreta en algo rutinario</td>
           </tr>
           <tr>
             <td>HU4</td>
-            <td></td>
+            <td>Como usuario de la aplicación, quiero consultar las estadísticas de un hábito,  para poder hacer seguimiento del mismo</td>
           </tr>
           <tr>
             <td>HU5</td>
-            <td></td>
+            <td>Como usuario de la aplicación, quiero comprobar el estado del motor estadístico, para comprobar que está funcionando correctamente </td>
           </tr>
           <tr>
             <td>HU6</td>
-            <td></td>
+            <td>Como usuario de la aplicación, quiero editar un hábito, para poder cambiar mi objetivo en caso de considerarlo necesario </td>
           </tr>
           <tr>
             <td>HU7</td>
-            <td></td>
+            <td>Como usuario de la aplicación, quiero exportar información de un hábito, para tener la información disponible en otros dispositivos </td>
           </tr>
       </table>
     </li>
@@ -98,7 +98,7 @@
 <ul>
     <li><h3>Diagrama Arquitectura de Hardware</h3>
         <img src="https://www.lucidchart.com/publicSegments/view/527b6b3d-d0f9-44a8-bc87-48565bf9918f/image.png">
-        <p>El sistema que se pretende desarrollar para la solicitud de ejecución de pruebas, va a ser una aplicación web, la cual hace uso de una base datos en donde se va a persistir la información de los requerimientos. Así mismo, se va a tener un repositorio para los scripts de pruebas a ejecutar; este último, debe tener conexión con el web server en donde se encuentra alojado el sitio.</p>
+        <p>El sistema que se pretende desarrollar para la solicitud de ejecución de pruebas, va a ser una aplicación web, la cual hace uso de una base datos en donde se va a persistir la información de los requerimientos. Así mismo, se va a tener un repositorio para los scripts de pruebas a ejecutar; este último, debe taener conexión con el web server en donde se encuentra alojado el sitio.</p>
         <p>El web server tendrá una conexión a una cola de peticiones, donde llegarán los requerimientos de ejecución de pruebas. De igual manera, se establece una conexión entre la cola y un servicio que se encargará de desplegar las instancias donde se realizarán las pruebas.</p>
     </li>
     <li>
