@@ -1,34 +1,34 @@
 <h1>Proceso exploratorio y de adquisición de conocimiento de la aplicación</h1>
 <ul>
-       <li><h3>PrestaShop</h3>
+        <li><h3>PrestaShop</h3>
       <table>
           <tr>
             <td><b>Código</b></td>
             <td><b>Descripción</b></td>
           </tr>
           <tr>
-            <td>HU1: Como administrador de la página quiero crear un articulo con su descripción, para que esta se vea publicada en el menú del cliente y este pueda comprar el articulo</td>
-            <td></td>
+            <td>HU1:</td>
+            <td>Como administrador de la página quiero crear un articulo con su descripción, para que esta se vea publicada en el menú del cliente y este pueda comprar el articulo</td>
           </tr>
           <tr>
-            <td>HU2: Cómo usuario comprador quiero ver el listado de los articulos que se venden en el sistema PrestaShop, para poder elegir el articulo que quiero comprar.</td>
-            <td></td>
+            <td>HU2:</td>
+            <td>Cómo usuario comprador quiero ver el listado de los articulos que se venden en el sistema PrestaShop, para poder elegir el articulo que quiero comprar.</td>
           </tr>
           <tr>
-            <td>HU3: Cómo administrador quiero poder agregar inventario de un articulo, para que este se muestre en el listado de articulos del comprador como disponible.</td>
-            <td></td>
+            <td>HU3:</td>
+            <td>Cómo administrador quiero poder agregar inventario de un articulo, para que este se muestre en el listado de articulos del comprador como disponible.</td>
           </tr>
           <tr>
-            <td>HU4: Cómo administrador quiero poder agregar los métodos de envío que les puedo ofrecer a mis compradores, para que el comprador pueda elegir el que mejor se acomode a sus necesidades</td>
-            <td></td>
+            <td>HU4:</td>
+            <td>Cómo administrador quiero poder agregar los métodos de envío que les puedo ofrecer a mis compradores, para que el comprador pueda elegir el que mejor se acomode a sus necesidades</td>
           </tr>
           <tr>
-            <td>HU5: Cómo usuario quiero poder mi carrito de compras con los articulos que he seleccionado de la lista de articulos, para conocer la descripción de los articulos que voy a comprar y su respectivo precio</td>
-            <td></td>
+            <td>HU5:</td>
+            <td>Cómo usuario quiero poder mi carrito de compras con los articulos que he seleccionado de la lista de articulos, para conocer la descripción de los articulos que voy a comprar y su respectivo precio</td>
           </tr>
 		  <tr>
-            <td>HU6: Cómo administrador quiero poder categorizar los articulos que voy a vender, para poderlos agrupar y que el comprador pueda consultarlos según su categoría</td>
-            <td></td>
+            <td>HU6:</td>
+            <td>Cómo administrador quiero poder categorizar los articulos que voy a vender, para poderlos agrupar y que el comprador pueda consultarlos según su categoría</td>
           </tr>
       </table>      
     </li>
