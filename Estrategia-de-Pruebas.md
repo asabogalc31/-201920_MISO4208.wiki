@@ -56,6 +56,7 @@
             <li>Usuarios
                <ul>
                    <li>Consulta del carrito de compras</li>
+                   <li>Consulta de articulos</li>
                </ul>
             </li>
         </ul>
