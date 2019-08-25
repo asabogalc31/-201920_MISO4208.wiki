@@ -69,14 +69,14 @@ Se asigna un equipo de 4 desarrolladores para la ejecución de pruebas, un repos
 
 <ul>
 <li><h3>Estrategia de pruebas</h3>
-    <p>Se definió la estrategia de pruebas para los aplicativos seleccionados (PrestaShop, GNUCash, Loop Habit Tracke.</p>
+    <p>Se definió la estrategia de pruebas para los aplicativos seleccionados (PrestaShop, GNUCash, Loop Habit Tracke).</p>
 	<p>En el siguiente link encontrará el documento asociado a la estrategia de pruebas: </p>
 	<a href="url">https://bit.ly/2ZmgWrf</a>
 </li>
 
 <li><h3>Documento inicial de la arquitectura</h3>
     <p>Se definió un modelo inicial de arquitectura con el fin de dar solución al requerimiento planteado de pruebas para las aplicaciones.</p>
-	<p>En el siguiente link encontrará el documento asociado a la estrategia de pruebas: </p>
+	<p>En el siguiente link encontrará el documento asociado a la arquitectura: </p>
 	<a href="url">https://bit.ly/2ziWokC</a>
 
     
