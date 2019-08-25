@@ -91,8 +91,6 @@
 </ul>
 
 <h1>Diseño del sistema</h1>
-<p></p>
-<h1>Decisiones de diseño</h1>
 <ul>
     <li><h3>Diagrama Arquitectura de Hardware</h3>
         <img src="https://www.lucidchart.com/publicSegments/view/527b6b3d-d0f9-44a8-bc87-48565bf9918f/image.png">
