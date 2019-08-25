@@ -103,6 +103,6 @@
     </li>
     <li>
         <h3>Diagrama Arquitectura de Componentes</h3>
-        <img src="https://www.lucidchart.com/publicSegments/view/5a267da3-c646-4c19-96ea-c96db23fec5d/image.png">
+        <img src="https://www.lucidchart.com/publicSegments/view/b4e61fc7-6102-42b6-8f7f-96a5717e81f5/image.png">
     </li>
 </ul>
