@@ -3,8 +3,8 @@
     <li><h3>Prestashop</h3>
       <table>
           <tr>
-            <td>HU</td>
-            <td>Descripción</td>
+            <td><b>Código</b></td>
+            <td><b>Descripción</b></td>
           </tr>
           <tr>
             <td>HU1</td>
@@ -31,8 +31,8 @@
     <li><h3>GNUCash</h3>
       <table>
           <tr>
-            <td>HU</td>
-            <td>Descripción</td>
+            <td><b>Código</b></td>
+            <td><b>Descripción</b></td>
           </tr>
           <tr>
             <td>HU1</td>
@@ -55,8 +55,8 @@
     <li><h3>Loop Habit Tracker</h3>
       <table>
           <tr>
-            <td>HU</td>
-            <td>Descripción</td>
+            <td><b>Código</b></td>
+            <td><b>Descripción</b></td>
           </tr>
           <tr>
             <td>HU1</td>
