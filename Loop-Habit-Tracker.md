@@ -1,0 +1,38 @@
+<ul>
+<li><h2>Loop Habit Tracker</h2>
+      <table>
+          <tr>
+            <td><b>Código</b></td>
+            <td><b>Descripción</b></td>
+          </tr>
+          <tr>
+            <td>HU1</td>
+            <td>Como usuario de la aplicación, quiero que esta tenga un modo nocturno, para tener una experiencia más amigable con mi visión </td>
+          </tr>
+          <tr>
+            <td>HU2</td>
+            <td>Como usuario de la aplicación, quiero poder crear un hábito para iniciar el proceso de seguimiento sobre el mismo</td>
+          </tr>
+          <tr>
+            <td>HU3</td>
+            <td>Como usuario de la aplicación, quiero marcar el día de un hábito como hecho, para poder registrar que he cumplido con mi objetivo personal de convertir una acción concreta en algo rutinario</td>
+          </tr>
+          <tr>
+            <td>HU4</td>
+            <td>Como usuario de la aplicación, quiero consultar las estadísticas de un hábito,  para poder hacer seguimiento del mismo</td>
+          </tr>
+          <tr>
+            <td>HU5</td>
+            <td>Como usuario de la aplicación, quiero comprobar el estado del motor estadístico, para comprobar que está funcionando correctamente </td>
+          </tr>
+          <tr>
+            <td>HU6</td>
+            <td>Como usuario de la aplicación, quiero editar un hábito, para poder cambiar mi objetivo en caso de considerarlo necesario </td>
+          </tr>
+          <tr>
+            <td>HU7</td>
+            <td>Como usuario de la aplicación, quiero exportar información de un hábito, para tener la información disponible en otros dispositivos </td>
+          </tr>
+      </table>
+    </li>
+</ul>
