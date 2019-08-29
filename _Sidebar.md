@@ -4,6 +4,7 @@
     <li><a href="https://bit.ly/31EQBSG">Sprint 1</a>
         <ol>
                 <li><a href="https://bit.ly/2MkxsC9">Bitácora</a></li>
+                <li><a href="https://bit.ly/2KGF9k1">Pruebas exploratorias</a></li>
                 <li><a href="https://bit.ly/2ZmgWrf">Estrategia de pruebas</a>
                     <ul>
                         <li><a href="https://bit.ly/30GQzJP">PrestaShop</a></li>
