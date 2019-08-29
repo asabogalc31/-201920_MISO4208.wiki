@@ -7,9 +7,9 @@
                 <li><a href="https://bit.ly/2ZmgWrf">Estructura de pruebas</a></li>
                 <li><a href="https://bit.ly/2ziWokC">Arquitectura</a>
                     <ul>
-                        <li><a href="https://bit.ly/2HvV6HH">Arquitectura PrestaShop</a></li>
-                        <li><a href="https://bit.ly/2zs6rEb">Arquitectura GNUCash</a></li>
-                        <li><a href="https://bit.ly/32eMUUf">Arquitectura Loop Habit Tracker</a></li>
+                        <li><a href="https://bit.ly/2HvV6HH">PrestaShop</a></li>
+                        <li><a href="https://bit.ly/2zs6rEb">GNUCash</a></li>
+                        <li><a href="https://bit.ly/32eMUUf">Loop Habit Tracker</a></li>
                     </ul>
                 </li>
         </ol>    
