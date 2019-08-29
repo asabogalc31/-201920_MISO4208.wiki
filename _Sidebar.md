@@ -5,7 +5,13 @@
         <ol>
                 <li><a href="https://bit.ly/2MkxsC9">Bitácora</a></li>
                 <li><a href="https://bit.ly/2ZmgWrf">Estructura de pruebas</a></li>
-                <li><a href="https://bit.ly/2ziWokC">Arquitectura</a></li>
+                <li><a href="https://bit.ly/2ziWokC">Arquitectura</a>
+                    <ul>
+                        <li><a href="https://bit.ly/2HvV6HH">Arquitectura PrestaShop</a></li>
+                        <li><a href="https://bit.ly/2zs6rEb">Arquitectura GNUCash</a></li>
+                        <li><a href="https://bit.ly/32eMUUf">Arquitectura Loop Habit Tracker</a></li>
+                    </ul>
+                </li>
         </ol>    
     </li>
     <li><a href="https://bit.ly/2NbA6cQ">Sprint 2</a></li>
