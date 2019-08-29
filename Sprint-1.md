@@ -1,4 +1,4 @@
-<p>En esta sección se va a realizar el registro de las actividades y avances para el Sprint 1.</p>
+<p>En esta sección encontrará la documentación realizada a lo largo del Sprint 1, en la cual se tiene el registro de las actividades y avances.</p>
 
 <h1>Contenido</h1>
 <ul>
