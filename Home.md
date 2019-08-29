@@ -9,5 +9,5 @@
 
 <h1>Contenido</h1>
 <ul>
-    <li><a href="https://bit.ly/31EQBSG">Bitácora</a></li>                
+    <li><a href="https://bit.ly/31EQBSG">Sprint 1</a></li>                
 </ul>
