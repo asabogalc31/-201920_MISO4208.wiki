@@ -49,7 +49,8 @@
     <li><h2>Información adicional</h2>
          <ul>
             <li><b>Versión actual:</b> </li>
-            <li><b>Versión mínima de Android:</b> </li>
+            <li><b>Versión de Android:</b> </li>
+            <li><b>Última actualización:</b> </li>
          </ul>
     </li>
 </ul>
