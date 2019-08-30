@@ -89,5 +89,6 @@ Se asigna un equipo de 4 desarrolladores para la ejecución de pruebas, un repos
 <p>
 
 ***
-<h1>1 Septiembre</h1>
+<h1>30 de Agosto/h1>
+<span><b><u>Tiempo invertido por integrante:</u></b> 8 horas</span>
 <p></p>
