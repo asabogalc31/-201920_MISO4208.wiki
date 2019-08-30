@@ -23,4 +23,28 @@
           </tr>
       </table>
     </li>
+ <li><h2>Arquitectura de la aplicación</h2>
+    </li>
+    <li><h2>Flujo de navegación</h2>
+         <img src="https://github.com/asabogalc31/-201920_MISO4208/blob/master/?raw=true">
+    </li>
+    <li><h2>Estructura de carpetas</h2>
+        <img src="https://github.com/asabogalc31/-201920_MISO4208/blob/master/?raw=true">
+        <p><strong>Exploración de las carpetas</strong>
+            <ul>
+                <li></li>
+                <li></li>
+                <li></li>
+                <li></li>
+                <li></li>
+                <li></li>
+            </ul>
+        </p>
+    </li>
+    <li><h2>Información adicional</h2>
+         <ul>
+            <li><b>Versión actual:</b> </li>
+            <li><b>Versión mínima de Android:</b> </li>
+         </ul>
+    </li>
 </ul>
