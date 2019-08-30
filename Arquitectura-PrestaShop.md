@@ -54,3 +54,9 @@
 
 -	Carpeta tools con algunas herramientas de conversores 
 </p>
+<div>
+<strong>Verificación tamaños de pantalla</strong>
+<p>
+Se realiza la verificación si las pantallas responde a los cambios de tamaño de pantalla y se evidencia que la página es responsiva tanto en la pantalla de admin como en la pantalla de usuario.
+</p>
+</div>
