@@ -90,7 +90,7 @@ Se asigna un equipo de 4 desarrolladores para la ejecución de pruebas, un repos
 
 ***
 <h1>30 de Agosto</h1>
-<span><b><u>Tiempo invertido por integrante:</u></b> 8 horas</span>
+<span><b><u>Tiempo invertido por integrante:</u></b> 8 horas</span><br/>
 <p>Se realizaron modificaciones a los modelos propuestos</p>
 <ul>
 <li>Ajuste del modelo de componentes de la aplicación a desarrollar.</li>
