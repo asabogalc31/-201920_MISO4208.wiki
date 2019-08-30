@@ -34,15 +34,15 @@
     <li><h2>Flujo de navegación</h2>
          <ul>
              <li><h3>Menú principal</h3>
-                 <img src ="https://github.com/asabogalc31/-201920_MISO4208/blob/master/menu%20usuario.jpg?raw=true">
+                 <img src ="https://github.com/asabogalc31/-201920_MISO4208/blob/master/Images/Arquitectura/Prestashop/menu usuario.jpg?raw=true">
              </li>
              <li><h3>Menú administración</h3>
-                 <img src="https://github.com/asabogalc31/-201920_MISO4208/blob/master/menu%20admin.jpg?raw=true">
+                 <img src="https://github.com/asabogalc31/-201920_MISO4208/blob/master/Images/Arquitectura/Prestashop/menu admin.jpg?raw=true">
              </li>
          </ul>
     </li>
     <li><h2>Estructura de carpetas</h2>
-        <img src="https://github.com/asabogalc31/-201920_MISO4208/blob/master/estructura%20carpetas.jpg?raw=true">
+        <img src="https://github.com/asabogalc31/-201920_MISO4208/blob/master/Images/Arquitectura/Prestashop/estructura carpetas.jpg?raw=true">
         <p>Exploración de las carpetas
             <ul>
                 <li>En la carpeta js se encuentran algunos archivos etiquetados como JQuery</li>
