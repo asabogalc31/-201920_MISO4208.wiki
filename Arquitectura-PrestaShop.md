@@ -38,3 +38,19 @@
 <div>
 <img src="https://github.com/asabogalc31/-201920_MISO4208/blob/master/menu%20admin.jpg?raw=true">
 </div>
+<div>
+<img src="https://github.com/asabogalc31/-201920_MISO4208/blob/master/estructura%20carpetas.jpg?raw=true">
+</div>
+<p>Exploración de las carpetas
+-	En la carpeta js se encuentran algunos archivos etiquetados como JQuery
+
+-	En la carpeta Controllers se encuentran los formularios del menú del cliente y del admin, divididos en carpetas con nombres front = formularios de cliente y admin = formularios del menú de admin
+
+-	En la carpeta docs se encuentran readme en varios idiomas, y una carpeta Docker
+
+-	En la carpeta src se encuentran carpetas relacionadas al kernel y api relacionadas.
+
+-	En la carpeta img se encuentran los recursos de la aplicación.
+
+-	Carpeta tools con algunas herramientas de conversores 
+</p>
