@@ -35,4 +35,26 @@
           </tr>
       </table>
     </li>
+    <li><h2>Flujo de navegación</h2>
+         <img src="https://github.com/asabogalc31/-201920_MISO4208/blob/master/Images/Arquitectura/Loop Habit Tracker/Grafo.png?raw=true">
+    </li>
+    <li><h2>Estructura de carpetas</h2>
+        <img src="https://github.com/asabogalc31/-201920_MISO4208/blob/master/Images/Arquitectura/Loop Habit Tracker/Estructura carpetas.PNG?raw=true">
+        <p><strong>Exploración de las carpetas</strong>
+            <ul>
+                <li></li>
+                <li></li>
+                <li></li>
+                <li></li>
+                <li></li>
+                <li></li>
+            </ul>
+        </p>
+    </li>
+    <li><h2>Información adicional</h2>
+         <ul>
+            <li><b>Versión actual:</b> 1.7.9</li>
+            <li><b>Versión mínima de Android:</b> </li>
+         </ul>
+    </li>
 </ul>
