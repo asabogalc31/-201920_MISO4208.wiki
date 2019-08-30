@@ -31,32 +31,31 @@
           </tr>
       </table> 
     </li>
+    <li><h2>Flujo de navegación</h2>
+         <ul>
+             <li><h3>Menú principal</h3>
+                 <img src ="https://github.com/asabogalc31/-201920_MISO4208/blob/master/menu%20usuario.jpg?raw=true">
+             </li>
+             <li><h3>Menú administración</h3>
+                 <img src="https://github.com/asabogalc31/-201920_MISO4208/blob/master/menu%20admin.jpg?raw=true">
+             </li>
+         </ul>
+    </li>
+    <li><h2>Estructura de carpetas</h2>
+        <img src="https://github.com/asabogalc31/-201920_MISO4208/blob/master/estructura%20carpetas.jpg?raw=true">
+        <p>Exploración de las carpetas
+            <ul>
+                <li>En la carpeta js se encuentran algunos archivos etiquetados como JQuery</li>
+                <li>En la carpeta Controllers se encuentran los formularios del menú del cliente y del admin, divididos en carpetas con nombres front = formularios de cliente y admin = formularios del menú de admin</li>
+                <li>En la carpeta docs se encuentran readme en varios idiomas, y una carpeta Docker</li>
+                <li>En la carpeta src se encuentran carpetas relacionadas al kernel y api relacionadas.</li>
+                <li>En la carpeta src se encuentran carpetas relacionadas al kernel y api relacionadas</li>
+                <li>En la carpeta img se encuentran los recursos de la aplicación</li>
+                <li>Carpeta tools con algunas herramientas de conversores</li>
+            </ul>
+    </li>
+    <li><h2>Validación dimensiones de pantalla</h2>
+        <p>Se realiza la validación si las pantallas responden a los cambios de tamaño de pantalla y se evidencia que la página es responsiva tanto en la pantalla de admin como en la pantalla de usuario.
+        </p>
+    </li>
 </ul>
-<div>
-<img src ="https://github.com/asabogalc31/-201920_MISO4208/blob/master/menu%20usuario.jpg?raw=true">
-</div>
-<div>
-<img src="https://github.com/asabogalc31/-201920_MISO4208/blob/master/menu%20admin.jpg?raw=true">
-</div>
-<div>
-<img src="https://github.com/asabogalc31/-201920_MISO4208/blob/master/estructura%20carpetas.jpg?raw=true">
-</div>
-<p>Exploración de las carpetas
--	En la carpeta js se encuentran algunos archivos etiquetados como JQuery
-
--	En la carpeta Controllers se encuentran los formularios del menú del cliente y del admin, divididos en carpetas con nombres front = formularios de cliente y admin = formularios del menú de admin
-
--	En la carpeta docs se encuentran readme en varios idiomas, y una carpeta Docker
-
--	En la carpeta src se encuentran carpetas relacionadas al kernel y api relacionadas.
-
--	En la carpeta img se encuentran los recursos de la aplicación.
-
--	Carpeta tools con algunas herramientas de conversores 
-</p>
-<div>
-<strong>Verificación tamaños de pantalla</strong>
-<p>
-Se realiza la verificación si las pantallas responde a los cambios de tamaño de pantalla y se evidencia que la página es responsiva tanto en la pantalla de admin como en la pantalla de usuario.
-</p>
-</div>
