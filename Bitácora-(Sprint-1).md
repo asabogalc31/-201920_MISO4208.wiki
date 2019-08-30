@@ -98,7 +98,7 @@ Se asigna un equipo de 4 desarrolladores para la ejecución de pruebas, un repos
     <li>En el diagrama de arquitectura de componentes de la aplicación que vamos a desarrollar, se establecieron las siguientes mejoras:
     <ul>
         <li>Se agrega un componente que agrupa los contenedores de las aplicaciones</li>
-        <li>Se agrega un componente para los scripts, lo que permitirá que el script sea ejecutado con una herramienta para probar una aplicación. A su vez, el script tiene una conexión con la base de datos para obtener el origen de datos de las pruebas.</li>
+        <li>Se agrega un componente para los scripts, lo que permitirá que el script sea ejecutado con una herramienta para probar una aplicación. A su vez, el script tiene acceso a la base de datos para obtener el origen de datos de las pruebas.</li>
         <li>En la base de datos también estará persistida la ruta del reporte generado.</li>
     <ul>
     </li>
