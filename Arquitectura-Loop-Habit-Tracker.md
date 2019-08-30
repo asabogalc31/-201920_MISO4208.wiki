@@ -55,8 +55,9 @@
     </li>
     <li><h2>Información adicional</h2>
          <ul>
-            <li><b>Versión actual:</b> 1.7.9</li>
-            <li><b>Versión mínima de Android:</b> </li>
+            <li><b>Versión actual:</b> 1.7.10</li>
+            <li><b>Versión de Android:</b> 4.0.3 y versiones posteriores</li>
+            <li><b>Última actualización:</b> 15 de julio de 2019</li>
          </ul>
     </li>
 </ul>
