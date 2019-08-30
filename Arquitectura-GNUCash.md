@@ -36,7 +36,7 @@
          <img src="https://github.com/asabogalc31/-201920_MISO4208/blob/master/?raw=true">
     </li>
     <li><h2>Estructura de carpetas</h2>
-        <img src="https://github.com/asabogalc31/-201920_MISO4208/blob/master/?raw=true">
+        <img src="https://github.com/asabogalc31/-201920_MISO4208/blob/master/Images/Arquitectura/GNUCash/Estructura.png">
         <p><strong>Exploración de las carpetas</strong>
             <ul>
                 <li></li>
