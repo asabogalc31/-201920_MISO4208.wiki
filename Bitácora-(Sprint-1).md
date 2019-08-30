@@ -13,15 +13,15 @@
 </p>
     </ul>
 
-<p>A continuación se realiza una breve descripción de cada una de ellas:</p>
+<p align="justify">A continuación se realiza una breve descripción de cada una de ellas:</p>
 
 <ul>
 <li><h3>Prestashop</h3>
-    <p>PrestaShop es una aplicación web de comercio electrónico de código abierto, comprometida a proporcionar la mejor experiencia de carrito de compras tanto para comerciantes como para clientes. Está escrito en PHP, es altamente personalizable, admite todos los principales servicios de pago, está traducido a muchos idiomas y está localizado para muchos países, tiene un diseño totalmente receptivo (tanto en la oficina como en la oficina administrativa), etc.</p>
+    <p align="justify">PrestaShop es una aplicación web de comercio electrónico de código abierto, comprometida a proporcionar la mejor experiencia de carrito de compras tanto para comerciantes como para clientes. Está escrito en PHP, es altamente personalizable, admite todos los principales servicios de pago, está traducido a muchos idiomas y está localizado para muchos países, tiene un diseño totalmente receptivo (tanto en la oficina como en la oficina administrativa), etc.</p>
 </li>
 
 <li><h3>GNU cash</h3>
-    <p>
+    <p align="justify">
     GnuCash Android es una aplicación complementaria de seguimiento de gastos para GnuCash (computadora de escritorio) diseñada para Android. Le permite registrar transacciones sobre la marcha y luego importar los datos a GnuCash para el escritorio. La aplicación es compatible con Android 4.4 KitKat (nivel de API 19) y superior.
 
 <b>El back está desarrollado en:</b> Java
@@ -33,7 +33,7 @@ Buscar en play Store como GNU Cash
 </li>
 
 <li><h3>Loop Habit Tracke</h3>
-    <p>
+    <p align="justify">
 Loop es una aplicación móvil que ayuda al usuario a crear y mantener buenos hábitos, permitiéndole alcanzar sus objetivos a largo plazo. Los gráficos y estadísticas detallados le muestran cómo sus hábitos mejoraron con el tiempo.
 <br><br>
 <b>El Back está desarrollado en:</b> Node.js
@@ -52,13 +52,13 @@ Se asigna un equipo de 4 desarrolladores para la ejecución de pruebas, un repos
 
 </ul>
     <h3>Inconvenientes<h3>
-<p>
+<p align="justify">
     <ul>
     <img src="https://img.icons8.com/offices/16/000000/warning-shield.png"><span> La aplicación HomeTap User Android no se encuentra disponible. Al abrir el link <a href"https://github.com/js-acevedo10/HomeTap-User-Android">HomeTap-User-Android</a> se visualiza error 404.</span>
 <br>
      <img src="https://img.icons8.com/offices/16/000000/warning-shield.png"><span> Con la aplicación  <a href"https://github.com/mantisbt/mantisbt">Mantisbt </a>tuvimos problemas de instalación, debido a inconvenientes con los archivos de instalación y la base de datos. Debido a esto cambiamos de aplicación web.</span>
     </ul>
-<p>
+</p>
 
 ***
 <h1>25 Agosto</h1>
@@ -75,7 +75,7 @@ Se asigna un equipo de 4 desarrolladores para la ejecución de pruebas, un repos
 </li>
 
 <li><h3>Documento inicial de la arquitectura</h3>
-    <p>Se definió un modelo inicial de arquitectura con el fin de dar solución al requerimiento planteado de pruebas para las aplicaciones.</p>
+    <p align="justify">Se definió un modelo inicial de arquitectura con el fin de dar solución al requerimiento planteado de pruebas para las aplicaciones.</p>
 	<p>En el siguiente link encontrará el documento asociado a la arquitectura: </p>
 	<a href="https://bit.ly/2ziWokC">Documento de Arquitectura</a>
 
