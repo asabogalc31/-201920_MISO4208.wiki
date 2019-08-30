@@ -93,8 +93,15 @@ Se asigna un equipo de 4 desarrolladores para la ejecución de pruebas, un repos
 <span><b><u>Tiempo invertido por integrante:</u></b> 8 horas</span><br/>
 <p>Se realizaron modificaciones a los modelos propuestos</p>
 <ul>
-<li>Ajuste del modelo de componentes de la aplicación a desarrollar. <a href="https://bit.ly/2ziWokC">Documento de Arquitectura</a></li>
-<li>Se adicionaron los modelos de navegación (grafos) de las aplicaciones a probar.</li>
+    <li>Ajuste del modelo de componentes de la aplicación a desarrollar. <a href="https://bit.ly/2ziWokC">Documento de Arquitectura</a></li>
+    <li>Se adicionaron los modelos de navegación (grafos) de las aplicaciones a probar.</li>
+    <li>En el diagrama de arquitectura de componentes de la aplicación que vamos a desarrollar, se establecieron las siguientes mejoras:
+    <ul>
+        <li>Se agrega un componente que agrupa los contenedores de las aplicaciones</li>
+        <li>Se agrega un componente para los scripts, lo que permitirá que el script sea ejecutado con una herramienta para probar una aplicación. A su vez, el script tiene una conexión con la base de datos para obtener el origen de datos de las pruebas.</li>
+        <li>En la base de datos también estará persistida la ruta del reporte generado.</li>
+    <ul>
+    </li>
 </ul>
 <h3>Inconvenientes<h3>
 <p>
