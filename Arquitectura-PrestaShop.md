@@ -43,7 +43,7 @@
     </li>
     <li><h2>Estructura de carpetas</h2>
         <img src="https://github.com/asabogalc31/-201920_MISO4208/blob/master/Images/Arquitectura/Prestashop/estructura carpetas.jpg?raw=true">
-        <p>Exploración de las carpetas
+        <p><strong>Exploración de las carpetas</strong>
             <ul>
                 <li>En la carpeta js se encuentran algunos archivos etiquetados como JQuery</li>
                 <li>En la carpeta Controllers se encuentran los formularios del menú del cliente y del admin, divididos en carpetas con nombres front = formularios de cliente y admin = formularios del menú de admin</li>
