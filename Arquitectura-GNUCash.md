@@ -23,7 +23,12 @@
           </tr>
       </table>
     </li>
- <li><h2>Arquitectura de la aplicación</h2>
+    <li><h2>Arquitectura de la aplicación</h2>
+    <p align="justify">La arquitectura recomendada por Google es la siguiente:</p>
+    <img src="https://github.com/asabogalc31/-201920_MISO4208/blob/master/Images/Arquitectura/GNUCash/Arq1.PNG?raw=true">
+    <img src="https://github.com/asabogalc31/-201920_MISO4208/blob/master/Images/Arquitectura/GNUCash/Arq2.PNG?raw=true">
+    <p align="justify">La arquitectura básicamente sigue la estructura recomendada por Google, con una capa para la UI constituida por los fragments y las activities, otra constituida por el repositorio que en este caso solo incluye el modelo y una base de datos local SQLite (no hay conexión a una base de datos remota)
+    </p>
     </li>
     <li><h2>Flujo de navegación</h2>
          <img src="https://github.com/asabogalc31/-201920_MISO4208/blob/master/?raw=true">
