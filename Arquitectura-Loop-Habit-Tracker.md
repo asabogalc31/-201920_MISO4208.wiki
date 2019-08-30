@@ -35,6 +35,8 @@
           </tr>
       </table>
     </li>
+    <li><h2>Arquitectura de la aplicación</h2>
+    </li>
     <li><h2>Flujo de navegación</h2>
          <img src="https://github.com/asabogalc31/-201920_MISO4208/blob/master/Images/Arquitectura/Loop Habit Tracker/Grafo.png?raw=true">
     </li>
