@@ -38,6 +38,7 @@
     <li><h2>Estructura de carpetas</h2>
         <img src="https://github.com/asabogalc31/-201920_MISO4208/blob/master/Images/Arquitectura/GNUCash/Estructura.png">
         <p><strong>Exploración de las carpetas</strong>
+<p> El proyecto tiene la estructura típica de un proyecto Android: </p>
             <ul>
                 <li></li>
                 <li></li>
@@ -50,7 +51,7 @@
     </li>
     <li><h2>Información adicional</h2>
          <ul>
-            <li><b>Versión actual:</b> </li>
+            <li><b>Versión actual:</b> 2.4.0</li>
             <li><b>Versión de Android:</b> </li>
             <li><b>Última actualización:</b> </li>
          </ul>
