@@ -33,7 +33,7 @@
     </p>
     </li>
     <li><h2>Flujo de navegación</h2>
-         <img src="https://github.com/asabogalc31/-201920_MISO4208/blob/master/Images/Arquitectura/GNUCash/graph.png">
+         <img src="https://github.com/asabogalc31/-201920_MISO4208/blob/master/Images/Arquitectura/GNUCash/grafo.png">
     </li>
     <li><h2>Estructura de carpetas</h2>
         <img src="https://github.com/asabogalc31/-201920_MISO4208/blob/master/Images/Arquitectura/GNUCash/Estructura.png">
