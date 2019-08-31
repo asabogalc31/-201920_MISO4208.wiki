@@ -57,8 +57,7 @@
                 <li>unhabits-core</li>
             </ul>
 <p>Todos los módulos tienen algunos archivos en Java y otros en Kotlin. Cada módulo tiene la estructura típica de un proyecto Android con su archivo manifest, los archivos de código fuente, los archivos assets (carpetas assets, res). La carpeta de test unitarios se encuentra en el módulo unhabits-core</p>
-
-        </p>
+</p>
     </li>
     <li><h2>Información adicional</h2>
          <ul>
