@@ -40,7 +40,7 @@
         <p><strong>Exploración de las carpetas</strong>
 <p> El proyecto (desarrollado en Java)  tiene la estructura típica de un proyecto Android : </p>
             <ul>
-                <li>Carpeta manifest con los elementos de configuración de la app (versión de android, nombre de la pp, icono launcher...)</li>
+                <li>Carpeta manifest con los elementos de configuración de la app (versión de android, nombre de la app, icono launcher...)</li>
                 <li>Una carpeta java que es la carpeta principal con el código fuente de la app, con directorios para la UI, el modelo, la base de datos, una carpeta utils...</li>
                 <li>Una carpeta con los tests unitarios de la app</li>
                 <li>Una carpeta para UI testing</li>
