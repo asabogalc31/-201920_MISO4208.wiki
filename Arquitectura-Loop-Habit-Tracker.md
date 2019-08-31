@@ -49,14 +49,15 @@
     <li><h2>Estructura de carpetas</h2>
         <img src="https://github.com/asabogalc31/-201920_MISO4208/blob/master/Images/Arquitectura/Loop Habit Tracker/Estructura carpetas.PNG?raw=true">
         <p><strong>Exploración de las carpetas</strong>
+<p>La aplicación está dividida en 4 módulos:</p>
             <ul>
-                <li></li>
-                <li></li>
-                <li></li>
-                <li></li>
-                <li></li>
-                <li></li>
+                <li>Android-base</li>
+                <li>Android-pickers</li>
+                <li>unhabits-android</li>
+                <li>unhabits-core</li>
             </ul>
+<p>Todos los módulos tienen algunos archivos en Java y otros en Kotlin. Cada módulo tiene la estructura típica de un proyecto Android con su archivo manifest, los archivos de código fuente, los archivos assets (carpetas assets, res). La carpeta de test unitarios se encuentra en el módulo unhabits-core</p>
+
         </p>
     </li>
     <li><h2>Información adicional</h2>
