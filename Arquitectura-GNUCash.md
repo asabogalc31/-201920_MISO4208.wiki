@@ -52,8 +52,8 @@
     <li><h2>Información adicional</h2>
          <ul>
             <li><b>Versión actual:</b> 2.4.0</li>
-            <li><b>Versión de Android:</b> </li>
-            <li><b>Última actualización:</b> </li>
+            <li><b>Versión de Android:</b> Android 4.4 KitKat (API 19) y superior</li>
+            <li><b>Última actualización:</b> 15 Jun 2018</li>
          </ul>
     </li>
 </ul>
