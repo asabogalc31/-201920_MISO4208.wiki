@@ -1,0 +1,10 @@
+<h1>8 Septiembre</h1>
+<span><b><u>Tiempo invertido por integrante:</u></b> -- horas</span>
+<p> A continuación se listan las actividades realizadas en esta semana: </p>
+<ul>
+    <li>Se realiza la exploración de Visual Studio 2019 como herramienta de desarrollo para la solución.</li>
+    <li>Se realizan ajustes a la arquitectura propuesta para la solución. Se incluyen un dispatcher, el cual se encargará de leer la información de la cola y asignarla a los workers. Así mismo, se establece una relación entre los workers y la base de datos para que estos obtengan la información de los scripts y los datos de insumo de las pruebas.</li>
+</ul>
+<h1>15 Septiembre</h1>
+
+<h1>20 Septiembre</h1>
