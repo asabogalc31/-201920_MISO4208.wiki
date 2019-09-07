@@ -21,6 +21,10 @@
                 </li>
         </ol>    
     </li>
-    <li><a href="https://bit.ly/2NbA6cQ">Sprint 2</a></li>
+    <li><a href="https://bit.ly/2NbA6cQ">Sprint 2</a>
+        <ol>
+                <li><a href="https://bit.ly/2k4Fh26">Bitácora</a></li>
+        </ol>
+    </li>
     <li><a href="https://bit.ly/2P2ucxf">Sprint 3</a></li>
 </ol>
