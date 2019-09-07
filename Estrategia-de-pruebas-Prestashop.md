@@ -62,8 +62,8 @@
     </li>
     <li><h2>Tipos y niveles de pruebas</h2>
         <ul>
-            <li><b>Nivel de prueba:</b> Pruebas exploratorias</li>
-            <li><b>Tipo de prueba:</b> Pruebas de aceptación</li>
+            <li><b>Tipo de prueba:</b> Pruebas exploratorias</li>
+            <li><b>Nivel de prueba:</b> Pruebas de aceptación</li>
         </ul>
     </li>
 </ul>
