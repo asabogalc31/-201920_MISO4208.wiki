@@ -5,6 +5,10 @@
     <li>Se realizan pruebas de concepto de Visual Studio 2019 como herramienta de desarrollo para la solución.</li>
     <li>Se realizan pruebas de concepto de SQL Server 2017 como herramienta de desarrollo para la base de datos.</li>
     <li>Se realizan ajustes a la arquitectura propuesta para la solución. Se incluyen un dispatcher, el cual se encargará de leer la información de la cola y asignarla a los workers. Así mismo, se establece una relación entre los workers y la base de datos para que estos obtengan la información de los scripts y los datos de insumo de las pruebas.</li>
+    <li>Se realiza prueba de concepto con RabbitMQ. En donde el script de Powershell del lado derecho es la Queue de RabitMQ que está escuchando y al lado izquierdo hay un script que realiza el envío de un mensaje a la Queue.
+        <img src ="https://github.com/asabogalc31/-201920_MISO4208/blob/master/Images/Bitacora/Sprint 2/RabbitMQConcept.PNG?raw=true">
+        <img src ="https://github.com/asabogalc31/-201920_MISO4208/blob/master/Images/Bitacora/Sprint 2/RabbitMQConsole.PNG?raw=true">
+    </li>
 </ul>
 <h1>15 Septiembre</h1>
 
