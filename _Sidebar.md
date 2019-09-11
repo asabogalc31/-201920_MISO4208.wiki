@@ -23,7 +23,14 @@
     </li>
     <li><a href="https://bit.ly/2NbA6cQ">Sprint 2</a>
         <ol>
-                <li><a href="https://bit.ly/2k4Fh26">Bitácora</a></li>
+             <li><a href="https://bit.ly/2k4Fh26">Bitácora</a></li>
+             <li><a href="https://bit.ly/2ktGccQ">Estrategia de pruebas</a>
+                <ul>
+                    <li><a href="">PrestaShop</a></li>
+                    <li><a href="">GNUCash</a></li>
+                    <li><a href="">Loop Habit Tracker</a></li>
+                </ul>
+             </li>
         </ol>
     </li>
     <li><a href="https://bit.ly/2P2ucxf">Sprint 3</a></li>
