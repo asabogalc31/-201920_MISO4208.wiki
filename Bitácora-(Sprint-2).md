@@ -26,6 +26,15 @@
             <li>En el back: <br><img src ="https://github.com/asabogalc31/-201920_MISO4208/blob/master/Images/Bitacora/Sprint 2/Back1.PNG?raw=true"></li>
             <li>En el front: <br><img src ="https://github.com/asabogalc31/-201920_MISO4208/blob/master/Images/Bitacora/Sprint 2/Front1.PNG?raw=true"></li>
         </ul>    
+        <p>Se realiza una configuración inicial indicando los datos de conexión con Azure.<br><img src ="https://github.com/asabogalc31/-201920_MISO4208/blob/master/Images/Bitacora/Sprint 2/ConnectionAzure.PNG?raw=true"><br>
+Después aparece la siguiente ventana, donde se selecciona la opción existente 
+    <img src ="https://github.com/asabogalc31/-201920_MISO4208/blob/master/Images/Bitacora/Sprint 2/AzureDestination.PNG?raw=true"><br>
+Después de realizar el LOGIN, los dos servicios creados en AZURE para el back y el Front aparecen disponibles para su despliegue 
+    <img src ="https://github.com/asabogalc31/-201920_MISO4208/blob/master/Images/Bitacora/Sprint 2/AppService.PNG?raw=true">
+    <br>
+Se crean 2 servicios APP Services en Azure: Uno para el front y otro para el back
+        <img src ="https://github.com/asabogalc31/-201920_MISO4208/blob/master/Images/Bitacora/Sprint 2/AppService2.PNG?raw=true"> 
+    </p>
     </li>
 </ul>
 <h1>20 Septiembre</h1>
