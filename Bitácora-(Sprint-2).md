@@ -1,5 +1,5 @@
 <h1>8 Septiembre</h1>
-<span><b><u>Tiempo invertido por integrante:</u></b> -- horas</span>
+<span><b><u>Tiempo invertido por integrante:</u></b> 4 horas</span>
 <p> A continuación se listan las actividades realizadas en esta semana: </p>
 <ul>
     <li>Se realizan pruebas de concepto de Visual Studio 2019 como herramienta de desarrollo para la solución.</li>
@@ -12,5 +12,20 @@
     </li>
 </ul>
 <h1>15 Septiembre</h1>
-
+<span><b><u>Tiempo invertido por integrante:</u></b> 4 horas</span>
+<p> A continuación se listan las actividades realizadas en esta semana: </p>
+<ul>
+    <li>Se crean los repositorios de front y back:</li>
+        <ul>
+            <li><b>Front:</b> Se crea un proyecto en Visual Studio.NET con framework NetCore 2.1 para el Front. En el <a href="https://github.com/jflaverde/VulkanoPruebasAutomatizadas-Front.git">link</a> se encuentra el repositorio de código</li>
+            <li><b>Back:</b> Se crea un proyecto en Visual Studio.NET con framework NetCore 2.1 para el Back. En el <a href="https://github.com/jflaverde/VulkanoPruebasAutomatizadas-back.git ">link</a> encuentra el repositorio de código</li>
+        </ul>
+    <li><b>Docker: </b>Se realizó un intento de crear un Docker por cada proyecto, sin embargo, por el tiempo que tenemos disponible no pudimos completar la prueba de concepto.</li>
+    <li>Se toma la decisión de realizar la conexión directa con Azure App Web, se crean los dos proyectos y el resultado es el siguiente: 
+        <ul>
+            <li>En el back: <br><img src ="https://github.com/asabogalc31/-201920_MISO4208/blob/master/Images/Bitacora/Sprint 2/Back1.PNG?raw=true"></li>
+            <li>En el front: <br><img src ="https://github.com/asabogalc31/-201920_MISO4208/blob/master/Images/Bitacora/Sprint 2/Front1.PNG?raw=true"></li>
+        </ul>    
+    </li>
+</ul>
 <h1>20 Septiembre</h1>
