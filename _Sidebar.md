@@ -28,7 +28,7 @@
                 <ul>
                     <li><a href="https://bit.ly/2kDequl">PrestaShop</a></li>
                     <li><a href="https://bit.ly/2m3cbRg">GNUCash</a></li>
-                    <li><a href="">Loop Habit Tracker</a></li>
+                    <li><a href="https://bit.ly/2kmA8CE">Loop Habit Tracker</a></li>
                 </ul>
              </li>
         </ol>
