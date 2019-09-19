@@ -36,7 +36,7 @@
     </li>
     <li><h2>Objetivos del proceso de pruebas</h2>
         <ul>
-            <li>Detectar defectos del producto a través de la realización de monkeytesting y BDD.</li>
+            <li>Detectar defectos del producto a través de la realización de monkey testing y BDD.</li>
         </ul>
     </li>
     <li><h2>Funcionalidades a probar</h2>
