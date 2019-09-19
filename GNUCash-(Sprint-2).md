@@ -51,7 +51,7 @@
     <li><h2>Tipos y niveles de pruebas</h2>
         <ul>
             <li><b>Tipo de prueba:</b> BDD y monkey testing</li>
-            <li><b>Nivel de prueba:</b> </li>
+            <li><b>Nivel de prueba:</b> Pruebas de sistema</li>
         </ul>
     </li>
 </ul>
