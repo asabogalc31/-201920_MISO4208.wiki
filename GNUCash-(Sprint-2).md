@@ -29,40 +29,28 @@
             </li>
             <li><h3>Contexto de uso</h3>
               <p align="justify">
-                  ---
-              </p>
-              <p align="justify">
-                  ---
+                  La aplicación está dirigida a pequeños negocios y a personas que desean llevar control de sus finanzas. El usuario puede usar cuentas que salen por defecto, para distintos rubros
               </p>
             </li>
         </ul>
     </li>
     <li><h2>Objetivos del proceso de pruebas</h2>
         <ul>
-            <li>Adquirir conocimiento del producto a través de la realización de pruebas exploratorias</li>
+            <li>Detectar defectos del producto a través de la realización de monkeytesting y BDD.</li>
         </ul>
     </li>
     <li><h2>Funcionalidades a probar</h2>
+        <p> Para las siguientes funcionalidades, se va a realizar el desarrollo de pruebas de tipo BDD usando Calabash
+        </p>
         <ul>
-            <li>Administrativos
-               <ul>
-                   <li>Creación de artículos de la tienda</li>
-                   <li>Categorización de artículos</li>
-                   <li>Disponibilidad de artículos</li>
-                   <li>Configuración de método de envío</li>
-               </ul>
-            </li>
-            <li>Usuarios
-               <ul>
-                   <li>Consulta del carrito de compras</li>
-                   <li>Consulta de articulos</li>
-               </ul>
-            </li>
+            <li>Configurar cuenta</li>
+            <li>Agregar montos a la lista de bienes por defecto (efectivo, cuenta corriente, cuenta de ahorros)</li>
         </ul>
+        <p> Las posibles acciones aleatorias a realizar en la aplicación se van a probar a través de monkey testing, haciendo uso de ADB.</p>
     </li>
     <li><h2>Tipos y niveles de pruebas</h2>
         <ul>
-            <li><b>Tipo de prueba:</b> </li>
+            <li><b>Tipo de prueba:</b> BDD y monkey testing</li>
             <li><b>Nivel de prueba:</b> </li>
         </ul>
     </li>
