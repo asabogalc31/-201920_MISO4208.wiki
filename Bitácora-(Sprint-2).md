@@ -38,3 +38,9 @@ Se crean 2 servicios APP Services en Azure: Uno para el front y otro para el bac
     </li>
 </ul>
 <h1>20 Septiembre</h1>
+<ul>
+    <li>Se desarrollaron los scripts de pruebas con Cypress para probar la aplicación de Prestashop. Se detectó que Cypress no soporta código Javascript dentro de él mismo, esto ayudó a realizar los eventos de mil clics en la aplicación de forma recursiva.</li>
+    <li>Se desarrollaron los scripts de pruebas BDD para las aplicaciones GNUCash y Loop Habit Tracker. También se identificó el comando para la ejecución de monkey testing para las aplicaciones de GNUCash y Loop Habit Tracker como prueba de concepto.</li>
+    <li>Se reestructuró la arquitectura de la solución, se incorpora un monitor que tiene la responsabilidad de consultar la base de datos e identificar que procesos están en cola, en caso tal que el balanceador presente alguna caída y la información de esta se pierda, el monitor restaura la información.</li>
+    <li>Se traslada la prueba de concepto del balanceador de cargas a un proyecto en C# para avanzar en la implementación. Inicialmente, se realiza la creación de una cola y la creación de un mensaje de prueba.</li>
+</ul>
