@@ -8,8 +8,8 @@
         <ul>
             <li><h3>Presupuesto de pruebas</h3>
                 <ul>
-                    <li></li>
-                    <li></li>
+                    <li>1 máquina en Azure con base de datos Sql Server.</li>
+                    <li>3 horas por cada integrante del equipo</li>
                 </ul>
             </li>
             <li><h3>Tiempo disponible para pruebas</h3>
@@ -19,12 +19,12 @@
             </li>
             <li><h3>¿Cobertura o densidad de defectos?</h3>
               <p align="justify">
-                 ---
+                 Para el Sprint 2 el equipo tiene como enfoque la realización de las pruebas semi automáticas para realizar la detección de defectos sobre la aplicación.
               </p>
             </li>
             <li><h3>Enfoque</h3>
               <p align="justify">
-                 ---
+                 Dado que el producto ya existe, el equipo se va a enfocar en la detección de defectos de la aplicación a probar. Por lo anterior, para el Sprint 2 el equipo va a tener un enfoque funcional en las pruebas del producto.
               </p>
             </li>
             <li><h3>Contexto de uso</h3>
