@@ -11,7 +11,7 @@
 <h1>Diseño del sistema</h1>
 <ul>
     <li><h3>Diagrama Arquitectura de Hardware</h3>
-        <img src="https://www.lucidchart.com/publicSegments/view/527b6b3d-d0f9-44a8-bc87-48565bf9918f/image.png">
+        <img src="https://bit.ly/2kLgVel">
         <p align="justify">El sistema que se pretende desarrollar para la solicitud de ejecución de pruebas, va a ser una aplicación web, la cual hace uso de una base datos en donde se va a persistir la información de los requerimientos. Así mismo, se va a tener un repositorio para los scripts de pruebas a ejecutar; este último, debe tener conexión con el web server en donde se encuentra alojado el sitio.</p>
         <p align="justify">El web server tendrá una conexión a una cola de peticiones, donde llegarán los requerimientos de ejecución de pruebas. De igual manera, se establece una conexión entre la cola y un servicio que se encargará de desplegar las instancias donde se realizarán las pruebas.</p>
     </li>
