@@ -48,8 +48,6 @@ Se crean 2 servicios APP Services en Azure: Uno para el front y otro para el bac
 <br/>
 <img src="http://g.recordit.co/7mTmIKKOXg.gif">
 </li>
-
-
     <li>Se reestructuró la arquitectura de la solución, se incorpora un monitor que tiene la responsabilidad de consultar la base de datos e identificar que procesos están en cola, en caso tal que el balanceador presente alguna caída y la información de esta se pierda, el monitor restaura la información.</li>
     <li>Se traslada la prueba de concepto del balanceador de cargas a un proyecto en C# para avanzar en la implementación. Inicialmente, se realiza la creación de una cola y la creación de un mensaje de prueba.</li>
 </ul>
