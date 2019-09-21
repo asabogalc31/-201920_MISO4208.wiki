@@ -42,7 +42,7 @@ Se crean 2 servicios APP Services en Azure: Uno para el front y otro para el bac
     <li>Se desarrollaron los scripts de pruebas con Cypress para probar la aplicación de Prestashop. Se detectó que Cypress no soporta código Javascript dentro de él mismo, esto ayudó a realizar los eventos de mil clics en la aplicación de forma recursiva.</li>
     <li>Se desarrollaron scripts de pruebas BDD para las aplicaciones GNUCash y Loop Habit Tracker. No se pudieron usar los emuladores de Android Studio a la hora de ejecutar Calabash pues aparecía el error "INSTALL_FAILED_NO_MATCHING_ABIS: Failed to extract native libraries". Se decidió usar un dispositivo físico y usar los programas Vysor, ApowerMirror y scrcpy (este se usa en terminal) para ver los resultados en pantalla, sin embargo estos entraban en conflicto con calabash, pues al igual que este, usan ADB lo que provoca el error "ADB server didn't ACK" que resulta de usar varias instancias de ADB al tiempo sobre el mismo dispositivo. Finalmente se usó el programa AirDroid que no provocó ningún conflicto. También se identificó el comando para la ejecución de monkey testing para las aplicaciones de GNUCash y Loop Habit Tracker como prueba de concepto.
 <br/>
-<img src=”http://g.recordit.co/DqH4Y4ivlV.gif”>
+<img src="http://g.recordit.co/DqH4Y4ivlV.gif">
 </li>
 
 
