@@ -1,7 +1,7 @@
 <ul>
     <li><h2>Descripción</h2>
        <p align="justify">
-          PrestaShop es una aplicación web de comercio electrónico de código abierto, comprometida a proporcionar la mejor experiencia de carrito de compras tanto para comerciantes como para clientes. Está escrito en PHP, es altamente personalizable, admite todos los principales servicios de pago, está traducido a muchos idiomas y está localizado para muchos países, tiene un diseño totalmente receptivo,etc. 
+          GnuCash Android es una aplicación complementaria de seguimiento de gastos para GnuCash (computadora de escritorio) diseñada para Android. Le permite registrar transacciones sobre la marcha y luego importar los datos a GnuCash para el escritorio. La aplicación es compatible con Android 4.4 KitKat (nivel de API 19) y superior. 
        </p>
     </li>
     <li><h2>Contexto de ejecución</h2>
