@@ -33,7 +33,7 @@
              </li>
         </ol>
     </li>
-    <li><a href="https://bit.ly/2NbA6cQ">Sprint 3</a>
+    <li><a href="https://bit.ly/2P2ucxf">Sprint 3</a>
         <ol>
              <li><a href="https://bit.ly/35f0eu6">Bitácora</a></li>
              <li><a href="https://bit.ly/2ADdfzw">Estrategia de pruebas</a>
