@@ -38,7 +38,7 @@
              <li><a href="https://bit.ly/35f0eu6">Bitácora</a></li>
              <li><a href="https://bit.ly/2ADdfzw">Estrategia de pruebas</a>
                 <ul>
-                    <li><a href="https://bit.ly/2kDequl">PrestaShop</a></li>
+                    <li><a href="https://bit.ly/32YPjmf">PrestaShop</a></li>
                     <li><a href="https://bit.ly/2ACAZnp">GNUCash</a></li>
                     <li><a href="https://bit.ly/2kmA8CE">Loop Habit Tracker</a></li>
                 </ul>
