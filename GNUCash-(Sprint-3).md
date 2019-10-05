@@ -42,6 +42,11 @@
             <li></li>
         </ul>
     </li>
+<li><h2>Version software de pruebas</h2>
+        <ul>
+            <li>Texto</li>
+        </ul>
+    </li>
     <li><h2>Funcionalidades a probar</h2>
         <ul>
             <li>Administrativos
