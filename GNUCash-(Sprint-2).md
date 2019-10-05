@@ -39,6 +39,11 @@
             <li>Detectar defectos del producto a través de la realización de monkey testing y BDD.</li>
         </ul>
     </li>
+    <li><h2>Vesrion software de pruebas</h2>
+        <ul>
+            <li>Calabash-android 0.9.12</li>
+        </ul>
+    </li>
     <li><h2>Funcionalidades a probar</h2>
         <p> Para las siguientes funcionalidades, se va a realizar el desarrollo de pruebas de tipo BDD usando Calabash
         </p>
