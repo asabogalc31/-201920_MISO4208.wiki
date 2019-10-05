@@ -39,6 +39,11 @@
             <li>Detectar defectos del producto a través de la realización de monkey testing y BDD.</li>
         </ul>
     </li>
+    <li><h2>Version software de pruebas</h2>
+        <ul>
+            <li>Calabash-android 0.9.12</li>
+        </ul>
+    </li>
     <li><h2>Funcionalidades a probar</h2>
         <ul>
             <li>Activación de modo nocturno</li>
