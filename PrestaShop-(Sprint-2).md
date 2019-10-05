@@ -42,6 +42,11 @@
             <li>Detectar defectos del producto a través de la realización de random testing.</li>
         </ul>
     </li>
+    <li><h2>Version software pruebas</h2>
+        <ul>
+            <li>Cypress 3.4.1</li>
+        </ul>
+    </li>
     <li><h2>Funcionalidades a probar</h2>
         <ul>
             <li>Administrativos
