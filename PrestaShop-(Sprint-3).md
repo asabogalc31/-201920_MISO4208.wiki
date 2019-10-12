@@ -46,7 +46,9 @@
     </li>
     <li><h2>Version software de pruebas</h2>
         <ul>
-            <li>Texto</li>
+            <li>Prestashop 1.7.7</li>
+            <li>CypressIO 3.4.1</li>
+            <li>Puppeteer 1.20.0</li>
         </ul>
     </li>
     <li><h2>Funcionalidades a probar</h2>
