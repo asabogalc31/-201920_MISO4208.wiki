@@ -73,7 +73,7 @@ Create accounts and subaccounts:
 | Create a subaccount and select the placeholder account checkbox       |  :heavy_check_mark: |
 | Create a subaccount and add it to favorite                            |  :heavy_check_mark: |
     
-    </li>
+</li>
     <li><h2>Tipos y niveles de pruebas</h2>
         <ul>
             <li><b>Tipo de prueba:</b></li>
