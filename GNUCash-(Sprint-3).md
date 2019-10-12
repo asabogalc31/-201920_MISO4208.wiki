@@ -46,11 +46,13 @@
         </ul>
     </li>
     <li><h2>Funcionalidades a probar</h2>
-|   |   |   |   |   |
-|---|---|---|---|---|
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
+
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
+    
     </li>
     <li><h2>Tipos y niveles de pruebas</h2>
         <ul>
