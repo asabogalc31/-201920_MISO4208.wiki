@@ -48,7 +48,8 @@ La aplicación está dirigida a personas que  desean crear buenos hábitos y qui
     </li>
     <li><h2>Funcionalidades a probar</h2>
         Create habits
-| Create habits                                                           | Resultado |
+
+| Escenario                                                           | Resultado |
 | -------------                                                       | ------------- |
 | Create habits with several names                                    |  :heavy_check_mark: |
 | Create a habit and leave the name field empty                       |  :heavy_check_mark: |
