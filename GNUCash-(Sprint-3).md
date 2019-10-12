@@ -184,7 +184,7 @@ Se implementó una prueba con 200000 eventos sobre GNUCash con la siguiente inst
 A continuaciòn se explica lo que hacen los parámetros usados.  Ignore crashes, permite que a pesar de que haya un crash el monkey no se detenga y siga generando eventos sobre la aplicación, que vuelve a correr después del crash. De esta forma se ejecutan la totalidad de eventos.  El parámetro Throttle permite fijar el tiempo entre evento (en este caso 100 ms). Pct syskeys disminuye la probabilidad de que el monkey ejecute eventos sobre el sistema. De todos modos ponerlo en su valor mínimo no detuvo del todo ese tipo de eventos por lo que finalmente lo que se hizo fue fijar la pantalla (screen pinning), para evitar eventos sobre opciones del dispositivo (WiFi, Bluetooth...) y hacer que se lleven a cabo solo sobre la app.
 </li>
 <li><h2>Resultados</h2>
-Las pruebas con Calabash no detectaron ningún error. En el caso del monkey se detectó el siguiente Crash:
+Las pruebas con Calabash no detectaron ningún error. En el caso del monkey se detectó el siguiente Crash (Device Samsung S9 Android 9.0, pinned screen, seed:1570849464303)::
 
 `CRASH: org.gnucash.android (pid 9678)`
 `// Short Msg: java.lang.IllegalArgumentException`
