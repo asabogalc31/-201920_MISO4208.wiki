@@ -2,12 +2,7 @@
 <span><b><u>Tiempo invertido por integrante:</u></b> 4 horas</span>
 <p> A continuación se listan las actividades realizadas en esta semana: </p>
 <ul>
-    <li>Se realizaron los ajustes solicitados, de acuerdo a la </li>
-        <ul>
-            <li></li>
-            <li></li>
-        </ul>
-    <li>Se mejoraron los procesos backend de la solución para ser consumidos por el front
+    <li>Se estructuró el mensaje enviado desde el back hasta la cola, con la información de la estrategia
 <pre><code>{
 	"Estrategia_ID": 1,
 	"Nombre": "Estrategia 1",
@@ -41,9 +36,9 @@
 	]
 }</code></pre>
 </li>
-    <li>Se modificaron los scripts de Cypress para ajustarlos a los requerimientos.</li>
-    <li>Se modificaron y agregaron scripts de Calabash para probar las features de configuración y creación de cuentas y subcuentas de GnuCash.</li> 
-    <li>Se modificaron y agregaron scripts de Calabash para probar las features de creación y filtrado de hábitos.</li>
+    <li>Se realiza el desarrollo de las pruebas E2E definiendo la estructura base del proyecto de pruebas</li>
+    <li>Se modificaron y agregaron scripts de Calabash para probar los features de configuración y creación de cuentas y subcuentas de GnuCash.</li> 
+    <li>Se modificaron y agregaron scripts de Calabash para probar los features de creación y filtrado de hábitos.</li>
 <li>Se avanzó en la interfaz gráfica de la solución
 <img src ="https://github.com/asabogalc31/-201920_MISO4208/blob/master/Images/Bitacora/Sprint 3/front.PNG">
         <br/></li>
@@ -52,15 +47,10 @@
 <span><b><u>Tiempo invertido por integrante:</u></b> 4 horas</span>
 <p> A continuación se listan las actividades realizadas en esta semana: </p>
 <ul>
-    <li>Se crearon los scripts para las pruebas de VRT</li>
-        <ul>
-            <li></li>
-            <li></li>
-        </ul>
     <li>Se avanzó en la creación del frontend de la solución para poder subir los archivos de los scripts</li>
-    <li>Se crearon los workers para la ejecucíon de las pruebas. Cada uno está configurado con 1 core y .75GB de memoria. 
+    <li>Se crearon los workers para la ejecucíon de las pruebas. Cada uno estará configurado con 1 core y 0.75GB de memoria. 
     </li>
-    <li>Se realizaron pruebas de generación de clicks random con Puppeteer, pero nos encontramos con muchos problemas al intentar genera recursividad en el script
+    <li>Se realizaron pruebas de generación de clicks random con Puppeteer, pero nos encontramos con muchos problemas al intentar generar recursividad en el script
 <img src="https://github.com/asabogalc31/-201920_MISO4208/blob/master/Images/Bitacora/Sprint 3/puppeteer.PNG">
         <br/></li>
     <li>Se creó una cuenta de Amazon Web Services para usar el servicio de Device Farm, que allí se ofrece (1000 minutos de pruebas gratis). Se creó un proyecto para las pruebas tanto de GnuCash como de Loop Habit Tracker:
@@ -79,5 +69,5 @@
 <br/>
         <img src ="https://github.com/asabogalc31/-201920_MISO4208/blob/master/Images/Bitacora/Sprint 3/device-farm-video.png">
     </li>
-    <li>Se hizo monkey testing sobre las aplicaciones GNUCash y Loop Habit Tracker con 200000 eventos sobre cada una por cerca de 5 horas. De esta forma se encontró un crash en GNUCash (esto se ve con más detalle en la correspondiente sección de esa app)</li>
+    <li>Se hizo monkey testing sobre las aplicaciones GNUCash y Loop Habit Tracker con 200.000 eventos sobre cada una por cerca de 5 horas. De esta forma se encontró un crash en GNUCash (esto se ve con más detalle en la correspondiente sección de esa app)</li>
 </ul>
