@@ -55,6 +55,23 @@ Create and configure an account:
 | Create an app account and disable the crash report sending          |  :heavy_check_mark: |
 | Create an app account and create the default finance accounts       |  :heavy_check_mark: |
 | Create an app account without creating the default finance accounts |  :heavy_check_mark: |
+
+Create accounts and subaccounts:
+
+| Escenario                                                             | Resultado |
+| -------------                                                         | ------------- |
+| Create an account with several names and descriptions (outline data)  |  :heavy_check_mark: |
+| Create an account with an empty name                                  |  :heavy_check_mark: |
+| Create an account with an empty description                           |  :heavy_check_mark: |
+| Create an account without select the placeholder account checkbox     |  :heavy_check_mark: |
+| Create an account and select the placeholder account checkbox         |  :heavy_check_mark: |
+| Create an account and add it to favorites                             |  :heavy_check_mark: |
+| Create a subaccount with several names and descriptions (outline data)|  :heavy_check_mark: |
+| Create a subaccount with an empty name                                |  :heavy_check_mark: |
+| Create a subaccount with an empty description                         |  :heavy_check_mark: |
+| Create a subaccount without select the placeholder account checkbox   |  :heavy_check_mark: |
+| Create a subaccount and select the placeholder account checkbox       |  :heavy_check_mark: |
+| Create a subaccount and add it to favorite                            |  :heavy_check_mark: |
     
     </li>
     <li><h2>Tipos y niveles de pruebas</h2>
