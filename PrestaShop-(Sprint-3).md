@@ -39,7 +39,9 @@
     </li>
     <li><h2>Objetivos del proceso de pruebas</h2>
         <ul>
-            <li></li>
+            <li>Detectar defectos del producto a través de la realización de random testing.</li>
+            <li>Detectar errores del producto a través de la realización de rippers.</li>
+            <li>Detectar cambios del producto a través de la realización de VRT.</li>
         </ul>
     </li>
     <li><h2>Version software de pruebas</h2>
