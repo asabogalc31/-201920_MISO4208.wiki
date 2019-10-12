@@ -51,8 +51,8 @@ Create and configure an account:
 
 | Escenario                                                   | Resultado |
 | -------------                                               | ------------- |
-| Create an app account and enable the crash report sending   |  - [x] item1  |
-| Create an app account and disable the crash report sending  |  [x]  |
+| Create an app account and enable the crash report sending   |  :heavy_check_mark: |
+| Create an app account and disable the crash report sending  |  :heavy_check_mark: |
     
     </li>
     <li><h2>Tipos y niveles de pruebas</h2>
