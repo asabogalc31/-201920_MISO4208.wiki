@@ -60,8 +60,10 @@
             </li>
             <li>Usuarios
                <ul>
-                   <li></li>
-                   <li></li>
+                   <li>Usuarios invitados pueden comprar uno o más items</li>
+                   <li>Usuarios crean cuentas y pueden comprar uno o más items</li>
+                   <li>Eliminar productos del carrito.</li>
+                   <li>Validar el valor de compra de cada item del carrito.</li>
                </ul>
             </li>
         </ul>
