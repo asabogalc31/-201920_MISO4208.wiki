@@ -72,9 +72,15 @@ Create accounts and subaccounts:
 | Create a subaccount without select the placeholder account checkbox   |  :heavy_check_mark: |
 | Create a subaccount and select the placeholder account checkbox       |  :heavy_check_mark: |
 | Create a subaccount and add it to favorite                            |  :heavy_check_mark: |
+
+Monkey Testing
+
+Se implementó una prueba con 200000 eventos sobre GNUCash con la siguiente instrucción:
+
+`adb shell monkey -p org.gnucash.android --ignore-crashes --throttle 100 -v --pct-syskeys 0 150000 > log.txt`
     </li>
 
-    <li><h2>Funcionalidades a probar</h2>
+    <li><h2>Resultados</h2>
         
     </li>
     <li><h2>Tipos y niveles de pruebas</h2>
