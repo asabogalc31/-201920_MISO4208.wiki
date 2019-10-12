@@ -21,48 +21,54 @@
             </li>
             <li><h3>¿Cobertura o densidad de defectos?</h3>
               <p align="justify">
-                 Texto
+                  Enfoque en la detección de defectos de la aplicación a probar
               </p>
             </li>
             <li><h3>Enfoque</h3>
               <p align="justify">
-                 Texto
+Para el Sprint 3 el equipo tiene como enfoque la realización de las pruebas semi automáticas para realizar la detección de defectos sobre la aplicación.
               </p>
             </li>
             <li><h3>Contexto de uso</h3>
               <p align="justify">
-                  Texto
-              </p>
-              <p align="justify">
-                  Texto
-              </p>
+La aplicación está dirigida a personas que  desean crear buenos hábitos y quieren hacer seguimiento de su progreso a lo largo del tiempo. Permite establecer recordatorios de actividades que se repiten cada cierto tiempo (hábitos) y llevar un control estadístico de su cumplimiento.
+              </p>              
             </li>
         </ul>
     </li>
     <li><h2>Objetivos del proceso de pruebas</h2>
         <ul>
-            <li></li>
+            <li>Detectar defectos del producto a través de la realización de monkey testing y BDD.</li>
         </ul>
     </li>
 <li><h2>Version software de pruebas</h2>
         <ul>
-            <li>Texto</li>
+            <li>Calabash-android 0.9.12</li>
         </ul>
     </li>
     <li><h2>Funcionalidades a probar</h2>
-        <ul>
-            <li>Administrativos
-               <ul>
-                   <li></li>
-               </ul>
-            </li>
-            <li>Usuarios
-               <ul>
-                   <li></li>
-                   <li></li>
-               </ul>
-            </li>
-        </ul>
+        Create habits
+| Create habits                                                           | Resultado |
+| -------------                                                       | ------------- |
+| Create habits with several names                                    |  :heavy_check_mark: |
+| Create a habit and leave the name field empty                       |  :heavy_check_mark: |
+| Create a habit that repeats every day                               |  :heavy_check_mark: |
+| Create a habit that repeats every week                              |  :heavy_check_mark: |
+| Create a habit that repeats two times per week                      |  :heavy_check_mark: |
+| Create a habit that repeats five times per week                     |  :heavy_check_mark: |
+| Create a habit of number type with several names                    |  :heavy_check_mark: |
+| Create a habit of number type and leave the name field empty        |  :heavy_check_mark: |
+
+Monkey Testing
+
+Se implementó una prueba con 200000 eventos sobre GNUCash con la siguiente instrucción:
+
+```adb shell monkey -p org.gnucash.android --ignore-crashes --throttle 100 -v --pct-syskeys 0 200000 > log.txt```
+
+A continuaciòn se explica lo que hacen los parámetros usados.  Ignore crashes, permite que a pesar de que haya un crash el monkey no se detenga y siga generando eventos sobre la aplicación, que vuelve a correr después del crash. De esta forma se ejecutan la totalidad de eventos.  El parámetro Throttle permite fijar el tiempo entre evento (en este caso 100 ms). Pct syskeys disminuye la probabilidad de que el monkey ejecute eventos sobre el sistema. De todos modos ponerlo en su valor mínimo no detuvo del todo ese tipo de eventos por lo que finalmente lo que se hizo fue fijar la pantalla (screen pinning), para evitar eventos sobre opciones del dispositivo (WiFi, Bluetooth...) y hacer que se lleven a cabo solo sobre la app.
+</li>
+<li><h2>Resultados</h2>
+No se detectaron errores en ambas pruebas.. 
     </li>
     <li><h2>Tipos y niveles de pruebas</h2>
         <ul>
