@@ -72,9 +72,8 @@ Create accounts and subaccounts:
 | Create a subaccount without select the placeholder account checkbox   |  :heavy_check_mark: |
 | Create a subaccount and select the placeholder account checkbox       |  :heavy_check_mark: |
 | Create a subaccount and add it to favorite                            |  :heavy_check_mark: |
-    
-
     </li>
+
     <li><h2>Funcionalidades a probar</h2>
         
     </li>
