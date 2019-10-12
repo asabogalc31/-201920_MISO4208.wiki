@@ -11,6 +11,7 @@
                     <li>Device Farm AWS con 1000 minutos de prueba gratis.</li>
                     <li>1 máquina en Azure con base de datos Sql Server.</li>
                     <li>3 horas por cada integrante del equipo</li>
+                    <li>Samsung Galaxy S9 Android 9.0</li>
                 </ul>
             </li>
             <li><h3>Tiempo disponible para pruebas</h3>
@@ -183,8 +184,78 @@ Se implementó una prueba con 200000 eventos sobre GNUCash con la siguiente inst
 A continuaciòn se explica lo que hacen los parámetros usados.  Ignore crashes, permite que a pesar de que haya un crash el monkey no se detenga y siga generando eventos sobre la aplicación, que vuelve a correr después del crash. De esta forma se ejecutan la totalidad de eventos.  El parámetro Throttle permite fijar el tiempo entre evento (en este caso 100 ms). Pct syskeys disminuye la probabilidad de que el monkey ejecute eventos sobre el sistema. De todos modos ponerlo en su valor mínimo no detuvo del todo ese tipo de eventos por lo que finalmente lo que se hizo fue fijar la pantalla (screen pinning), para evitar eventos sobre opciones del dispositivo (WiFi, Bluetooth...) y hacer que se lleven a cabo solo sobre la app.
 </li>
 <li><h2>Resultados</h2>
-        
-    </li>
+Las pruebas con Calabash no detectaron ningún error. En el caso del monkey se detectó el siguiente Crash:
+
+`CRASH: org.gnucash.android (pid 9678)`
+`// Short Msg: java.lang.IllegalArgumentException`
+`// Long Msg: java.lang.IllegalArgumentException: the bind value at index 1 is null`
+`// Build Label: samsung/starqltezh/starqltechn:9/PPR1.180610.011/G9600ZHU5CSI2:user/release-keys`
+`// Build Changelist: G9600ZHU5CSI2`
+`// Build Time: 1567693032000`
+`// java.lang.IllegalArgumentException: the bind value at index 1 is null`
+`// 	at android.database.sqlite.SQLiteProgram.bindString(SQLiteProgram.java:192)`
+`// 	at android.database.sqlite.SQLiteProgram.bindAllArgsAsStrings(SQLiteProgram.java:228)`
+`// 	at android.database.sqlite.SQLiteDirectCursorDriver.query(SQLiteDirectCursorDriver.java:49)`
+`// 	at android.database.sqlite.SQLiteDatabase.rawQueryWithFactory(SQLiteDatabase.java:1865)`
+`// 	at android.database.sqlite.SQLiteDatabase.queryWithFactory(SQLiteDatabase.java:1712)`
+`// 	at android.database.sqlite.SQLiteDatabase.query(SQLiteDatabase.java:1583)`
+`// 	at android.database.sqlite.SQLiteDatabase.query(SQLiteDatabase.java:1751)`
+`// 	at org.gnucash.android.db.adapter.DatabaseAdapter.fetchAllRecords(DatabaseAdapter.java:506)`
+`// 	at org.gnucash.android.db.adapter.CommoditiesDbAdapter.getCommodity(CommoditiesDbAdapter.java:112)`
+`// 	at org.gnucash.android.app.GnuCashApplication.setDefaultCurrencyCode(GnuCashApplication.java:303)`
+`// 	at org.gnucash.android.ui.wizard.FirstRunWizardActivity.onClick(FirstRunWizardActivity.java:153)`
+`// 	at android.view.View.performClick(View.java:7333)`
+`// 	at android.widget.TextView.performClick(TextView.java:14160)`
+`// 	at android.view.View.performClickInternal(View.java:7299)`
+`// 	at android.view.View.onKeyUp(View.java:14249)`
+`// 	at android.widget.TextView.onKeyUp(TextView.java:8803)`
+`// 	at android.view.KeyEvent.dispatch(KeyEvent.java:3374)`
+`// 	at android.view.View.dispatchKeyEvent(View.java:13304)`
+`// 	at android.view.ViewGroup.dispatchKeyEvent(ViewGroup.java:1912)`
+`// 	at android.view.ViewGroup.dispatchKeyEvent(ViewGroup.java:1912)`
+`// 	at android.view.ViewGroup.dispatchKeyEvent(ViewGroup.java:1912)`
+`// 	at android.view.ViewGroup.dispatchKeyEvent(ViewGroup.java:1912)`
+`// 	at android.view.ViewGroup.dispatchKeyEvent(ViewGroup.java:1912)`
+`// 	at android.view.ViewGroup.dispatchKeyEvent(ViewGroup.java:1912)`
+`// 	at android.view.ViewGroup.dispatchKeyEvent(ViewGroup.java:1912)`
+`// 	at android.view.ViewGroup.dispatchKeyEvent(ViewGroup.java:1912)`
+`// 	at com.android.internal.policy.DecorView.superDispatchKeyEvent(DecorView.java:686)`
+`// 	at com.android.internal.policy.PhoneWindow.superDispatchKeyEvent(PhoneWindow.java:1869)`
+`// 	at android.app.Activity.dispatchKeyEvent(Activity.java:3446)`
+`// 	at android.support.v7.app.AppCompatActivity.dispatchKeyEvent(AppCompatActivity.java:534)`
+`// 	at android.support.v7.view.WindowCallbackWrapper.dispatchKeyEvent(WindowCallbackWrapper.java:58)`
+`// 	at android.support.v7.app.AppCompatDelegateImplBase$AppCompatWindowCallbackBase.dispatchKeyEvent(AppCompatDelegateImplBase.java:316)`
+`// 	at com.android.internal.policy.DecorView.dispatchKeyEvent(DecorView.java:564)`
+`// 	at android.view.ViewRootImpl$ViewPostImeInputStage.processKeyEvent(ViewRootImpl.java:6035)`
+`// 	at android.view.ViewRootImpl$ViewPostImeInputStage.onProcess(ViewRootImpl.java:5890)`
+`// 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:5343)`
+`// 	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:5396)`
+`// 	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:5362)`
+`// 	at android.view.ViewRootImpl$AsyncInputStage.forward(ViewRootImpl.java:5521)`
+`// 	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:5370)`
+`// 	at android.view.ViewRootImpl$AsyncInputStage.apply(ViewRootImpl.java:5578)`
+`// 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:5343)`
+`// 	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:5396)`
+`// 	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:5362)`
+`// 	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:5370)`
+`// 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:5343)`
+`// 	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:5396)`
+`// 	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:5362)`
+`// 	at android.view.ViewRootImpl$AsyncInputStage.forward(ViewRootImpl.java:5554)`
+`// 	at android.view.ViewRootImpl$ImeInputStage.onFinishedInputEvent(ViewRootImpl.java:5723)`
+`// 	at android.view.inputmethod.InputMethodManager$PendingEvent.run(InputMethodManager.java:3407)`
+`// 	at android.view.inputmethod.InputMethodManager.invokeFinishedInputEventCallback(InputMethodManager.java:2854)`
+`// 	at android.view.inputmethod.InputMethodManager.finishedInputEvent(InputMethodManager.java:2845)`
+`// 	at android.view.inputmethod.InputMethodManager$ImeInputEventSender.onInputEventFinished(InputMethodManager.java:3384)`
+`// 	at android.view.InputEventSender.dispatchInputEventFinished(InputEventSender.java:141)`
+`// 	at android.os.MessageQueue.nativePollOnce(Native Method)`
+`// 	at android.os.MessageQueue.next(MessageQueue.java:326)`
+`// 	at android.os.Looper.loop(Looper.java:181)`
+`// 	at android.app.ActivityThread.main(ActivityThread.java:6990)`
+`// 	at java.lang.reflect.Method.invoke(Native Method)`
+`// 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:494)`
+`// 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1445)`    
+</li>
     <li><h2>Tipos y niveles de pruebas</h2>
         <ul>
             <li><b>Tipo de prueba:</b></li>
