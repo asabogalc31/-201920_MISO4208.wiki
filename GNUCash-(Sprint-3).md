@@ -78,6 +78,8 @@ Monkey Testing
 Se implementó una prueba con 200000 eventos sobre GNUCash con la siguiente instrucción:
 
 ```adb shell monkey -p org.gnucash.android --ignore-crashes --throttle 100 -v --pct-syskeys 0 200000 > log.txt```
+
+A continuaciòn se explica lo que hacen los parámetros usados.  Ignore crashes, permite que a pesar de que haya un crash el monkey no se detenga y siga generando eventos sobre la aplicación, que vuelve a correr después del crash. De esta forma se ejecutan la totalidad de eventos.  El parámetro Throttle permite fijar el tiempo entre evento (en este caso 100 ms). Pct syskeys disminuye la probabilidad de que el monkey ejecute eventos sobre el sistema. De todos modos ponerlo en su valor mínimo no detuvo del todo ese tipo de eventos por lo que finalmente lo que se hizo fue fijar la pantalla (screen pinning), para evitar eventos sobre opciones del dispositivo (WiFi, Bluetooth...) y hacer que se lleven a cabo solo sobre la app.
     </li>
 
     <li><h2>Resultados</h2>
