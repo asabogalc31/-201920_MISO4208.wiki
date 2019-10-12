@@ -64,14 +64,15 @@
                    <li>Usuarios crean cuentas y pueden comprar uno o más items</li>
                    <li>Eliminar productos del carrito.</li>
                    <li>Validar el valor de compra de cada item del carrito.</li>
+                   <li>Validar cambios en el frontend.</li>
                </ul>
             </li>
         </ul>
     </li>
     <li><h2>Tipos y niveles de pruebas</h2>
         <ul>
-            <li><b>Tipo de prueba:</b></li>
-            <li><b>Nivel de prueba:</b></li>
+            <li><b>Tipo de prueba:</b> Ripper Testing, VRT, BDT</li>
+            <li><b>Nivel de prueba:</b> Pruebas de sistema</li>
         </ul>
     </li>
 </ul>
