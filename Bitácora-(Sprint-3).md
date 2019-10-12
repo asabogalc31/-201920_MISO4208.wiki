@@ -7,6 +7,40 @@
             <li></li>
             <li></li>
         </ul>
+    <li>Se mejoraron los procesos backend de la solución para ser consumidos por el front
+<pre><code>{
+	"Estrategia_ID": 1,
+	"Nombre": "Estrategia 1",
+	"Estado": {
+		"ID": 1,
+		"Nombre": "ABIERTO"
+	},
+	"Aplicacion": {
+		"Aplicacion_ID": 1,
+		"Nombre": "CYPRESS",
+		"Version": "1.0",
+		"Ruta_Aplicacion": "C:\\Program Files\\Crypress",
+		"Es_Web": true,
+		"Descripcion": "Cypress de prueba"
+	},
+	"TipoPruebas": [
+		{
+			"ID": 1,
+			"Nombre": "TEST_E2E",
+			"Parametros": null,
+			"Script": null,
+			"Descripcion": null,
+			"Estado": null,
+			"MQTipoPrueba": {
+				"ID": 1,
+				"Nombre": null,
+				"RouteKey": null,
+				"QueueName": null
+			}
+		}
+	]
+}</code></pre>
+</li>
     <li>Se modificaron los scripts de Cypress para ajustarlos a los requerimientos.</li>
     <li>Se modificaron y agregaron scripts de Calabash para probar las features de configuración y creación de cuentas y subcuentas de GnuCash.</li> 
     <li>Se modificaron y agregaron scripts de Calabash para probar las features de creación y filtrado de hábitos.</li>
