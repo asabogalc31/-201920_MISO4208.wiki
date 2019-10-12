@@ -51,7 +51,7 @@ Create and configure an account:
 
 | Escenario                                                   | Resultado |
 | -------------                                               | ------------- |
-| Create an app account and enable the crash report sending   |  [x]  |
+| Create an app account and enable the crash report sending   |  - [x] item1  |
 | Create an app account and disable the crash report sending  |  [x]  |
     
     </li>
