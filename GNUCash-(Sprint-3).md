@@ -49,11 +49,11 @@
 
 Create and configure an account:
 
-| Escenario                                                   | Resultado |
-| -------------                                               | ------------- |
-| Create an app account and enable the crash report sending   |  :heavy_check_mark: |
-| Create an app account and disable the crash report sending  |  :heavy_check_mark: |
-| Create an app account and create the default finance accounts |  :heavy_check_mark: |
+| Escenario                                                           | Resultado |
+| -------------                                                       | ------------- |
+| Create an app account and enable the crash report sending           |  :heavy_check_mark: |
+| Create an app account and disable the crash report sending          |  :heavy_check_mark: |
+| Create an app account and create the default finance accounts       |  :heavy_check_mark: |
 | Create an app account without creating the default finance accounts |  :heavy_check_mark: |
     
     </li>
