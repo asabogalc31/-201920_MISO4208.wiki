@@ -1,4 +1,4 @@
-<h1>29 Septiembre</h1>
+<h1>6 Octubre</h1>
 <span><b><u>Tiempo invertido por integrante:</u></b> 4 horas</span>
 <p> A continuación se listan las actividades realizadas en esta semana: </p>
 <ul>
@@ -48,7 +48,7 @@
 <img src ="https://github.com/asabogalc31/-201920_MISO4208/blob/master/Images/Bitacora/Sprint 3/front.PNG">
         <br/></li>
 </ul>
-<h1>6 Octubre</h1>
+<h1>13 Octubre</h1>
 <span><b><u>Tiempo invertido por integrante:</u></b> 4 horas</span>
 <p> A continuación se listan las actividades realizadas en esta semana: </p>
 <ul>
