@@ -38,5 +38,5 @@
 <br/>
         <img src ="https://github.com/asabogalc31/-201920_MISO4208/blob/master/Images/Bitacora/Sprint 3/device-farm-video.png">
     </li>
-    <li>Se hizo monkey testing sobre las aplicaciones GNUCash y Loop Habit Tracker con 200000 eventos sobre cada unapor cerca de 5 horas. De esta forma se encontró un crash en GNUCash</li>
+    <li>Se hizo monkey testing sobre las aplicaciones GNUCash y Loop Habit Tracker con 200000 eventos sobre cada una por cerca de 5 horas. De esta forma se encontró un crash en GNUCash (esto se ve con más detalle en la correspondiente sección de esa app)</li>
 </ul>
