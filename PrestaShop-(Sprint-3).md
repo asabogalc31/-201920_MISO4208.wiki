@@ -8,13 +8,13 @@
         <ul>
             <li><h3>Presupuesto de pruebas</h3>
                 <ul>
-                    <li></li>
-                    <li></li>
+                    <li>2 Maquinas virtuales</li>
+                    <li>3 horas por cada integrante del grupo</li>
                 </ul>
             </li>
             <li><h3>Tiempo disponible para pruebas</h3>
               <p align="justify">
-                 Texto
+                 9 horas equivalentes al 75% del tiempo total disponible (12 horas) por persona, para el desarrollo de las pruebas de esta aplicación en el Sprint 1.
               </p>
             </li>
             <li><h3>¿Cobertura o densidad de defectos?</h3>
