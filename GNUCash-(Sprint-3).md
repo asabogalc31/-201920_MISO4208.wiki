@@ -47,9 +47,12 @@
     </li>
     <li><h2>Funcionalidades a probar</h2>
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
+Create and configure an account:
+
+| Escenario                        | Resultado |
+| -------------                    | ------------- |
+| Create an app account and enable the crash report sending
+    Given I start the app and press next  | Content Cell  |
 | Content Cell  | Content Cell  |
     
     </li>
