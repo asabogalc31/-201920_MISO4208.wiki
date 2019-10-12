@@ -1,7 +1,7 @@
 <ul>
     <li><h2>Descripción</h2>
        <p align="justify">
-          Texto 
+          GnuCash Android es una aplicación complementaria de seguimiento de gastos para GnuCash (computadora de escritorio) diseñada para Android. Le permite registrar transacciones sobre la marcha y luego importar los datos a GnuCash para el escritorio. La aplicación es compatible con Android 4.4 KitKat (nivel de API 19) y superior.
        </p>
     </li>
     <li><h2>Contexto de ejecución</h2>
