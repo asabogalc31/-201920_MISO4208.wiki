@@ -24,7 +24,7 @@
             </li>
             <li><h3>Enfoque</h3>
               <p align="justify">
-                 Texto
+                 Dado que el producto ya existe, el equipo se va a enfocar en la detección de defectos de la aplicación a probar. Por lo anterior, para el Sprint 3 el equipo va a tener un enfoque funcional en las pruebas del producto.
               </p>
             </li>
             <li><h3>Contexto de uso</h3>
