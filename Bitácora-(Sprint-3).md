@@ -7,9 +7,9 @@
             <li></li>
             <li></li>
         </ul>
-    <li>Se modificaron los scripts de Cypress para ajustarlos a los requerimientos</li>
-    <li>Se modificaron y agregaron scripts de Calabash para probar las features de configuración y creación de cuentas y subcuentas de GnuCash</li> 
-    <li>Se modificaron y agregaron scripts de Calabash para probar las features de creación y filtrado de habitos</li>
+    <li>Se modificaron los scripts de Cypress para ajustarlos a los requerimientos.</li>
+    <li>Se modificaron y agregaron scripts de Calabash para probar las features de configuración y creación de cuentas y subcuentas de GnuCash.</li> 
+    <li>Se modificaron y agregaron scripts de Calabash para probar las features de creación y filtrado de hábitos.</li>
 </ul>
 <h1>6 Octubre</h1>
 <span><b><u>Tiempo invertido por integrante:</u></b> 4 horas</span>
