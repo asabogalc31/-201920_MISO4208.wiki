@@ -77,7 +77,7 @@ Monkey Testing
 
 Se implementó una prueba con 200000 eventos sobre GNUCash con la siguiente instrucción:
 
-`adb shell monkey -p org.gnucash.android --ignore-crashes --throttle 100 -v --pct-syskeys 0 150000 > log.txt`
+```adb shell monkey -p org.gnucash.android --ignore-crashes --throttle 100 -v --pct-syskeys 0 200000 > log.txt```
     </li>
 
     <li><h2>Resultados</h2>
