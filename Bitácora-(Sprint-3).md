@@ -24,7 +24,7 @@
     <li>Se crearon los workers para la ejecucíon de las pruebas. Cada uno está configurado con 1 core y .75GB de memoria. 
     </li>
     <li>Se realizaron pruebas de generación de clicks random con Puppeteer, pero nos encontramos con muchos problemas al intentar genera recursividad en el script
-<img src ="https://bit.ly/325ouwC">
+<img src="https://github.com/asabogalc31/-201920_MISO4208/blob/master/Images/Bitacora/Sprint 3/puppeteer.PNG">
         <br/></li>
     <li>Se creó una cuenta de Amazon Web Services para usar el servicio de Device Farm, que allí se ofrece (1000 minutos de pruebas gratis). Se creó un proyecto para las pruebas tanto de GnuCash como de Loop Habit Tracker:
         <img src ="https://github.com/asabogalc31/-201920_MISO4208/blob/master/Images/Bitacora/Sprint 3/device-farm.png">
