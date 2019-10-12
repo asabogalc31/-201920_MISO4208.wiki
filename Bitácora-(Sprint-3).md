@@ -10,6 +10,9 @@
     <li>Se modificaron los scripts de Cypress para ajustarlos a los requerimientos.</li>
     <li>Se modificaron y agregaron scripts de Calabash para probar las features de configuración y creación de cuentas y subcuentas de GnuCash.</li> 
     <li>Se modificaron y agregaron scripts de Calabash para probar las features de creación y filtrado de hábitos.</li>
+<li>Se avanzó en la interfaz gráfica de la solución
+<img src ="https://github.com/asabogalc31/-201920_MISO4208/blob/master/Images/Bitacora/Sprint 3/front.PNG">
+        <br/></li>
 </ul>
 <h1>6 Octubre</h1>
 <span><b><u>Tiempo invertido por integrante:</u></b> 4 horas</span>
