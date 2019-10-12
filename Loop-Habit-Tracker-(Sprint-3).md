@@ -8,13 +8,15 @@
         <ul>
             <li><h3>Presupuesto de pruebas</h3>
                 <ul>
-                    <li></li>
-                    <li></li>
+                    <li>Device Farm AWS con 1000 minutos de prueba gratis.</li>
+                    <li>1 máquina en Azure con base de datos Sql Server.</li>
+                    <li>Samsung Galaxy S9 Android 9.0</li>
+                    <li>13.3 horas por dos integrantes del grupo</li>
                 </ul>
             </li>
             <li><h3>Tiempo disponible para pruebas</h3>
               <p align="justify">
-                 9 horas equivalentes al 75% del tiempo total disponible (12 horas) por persona, para el desarrollo de las pruebas de esta aplicación en el Sprint 3.
+                15.1 horas equivalentes al 111.11% del tiempo total disponible (12 horas) por persona, para el desarrollo de las pruebas de esta aplicación en el Sprint 3.
               </p>
             </li>
             <li><h3>¿Cobertura o densidad de defectos?</h3>
