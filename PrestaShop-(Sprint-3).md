@@ -55,7 +55,8 @@
         <ul>
             <li>Administrativos
                <ul>
-                   <li></li>
+                   <li>Detectar cambios de GUI.</li>
+                   <li>Creación de artículos de la tienda</li>
                </ul>
             </li>
             <li>Usuarios
@@ -64,7 +65,7 @@
                    <li>Usuarios crean cuentas y pueden comprar uno o más items</li>
                    <li>Eliminar productos del carrito.</li>
                    <li>Validar el valor de compra de cada item del carrito.</li>
-                   <li>Validar cambios en el frontend.</li>
+                   <li>Detectar cambios de GUI.</li>
                </ul>
             </li>
         </ul>
