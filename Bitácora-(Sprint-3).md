@@ -22,7 +22,7 @@
             <li></li>
         </ul>
     <li>Se avanzó en la creación del frontend de la solución para poder subir los archivos de los scripts</li>
-    <li>Se crearon los workers</li>
+    <li>Se crearon los workers para la ejecucíon de las pruebas. Cada uno está configurado con 1 core y .75GB de memoria.</li>
     <li> 
         <ul>
             <li></li>
