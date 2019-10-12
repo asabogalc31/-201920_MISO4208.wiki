@@ -46,6 +46,7 @@
         </ul>
     </li>
     <li><h2>Funcionalidades a probar</h2>
+
 | First Header  | Second Header |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
