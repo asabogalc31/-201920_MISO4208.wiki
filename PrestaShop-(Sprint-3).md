@@ -19,7 +19,7 @@
             </li>
             <li><h3>¿Cobertura o densidad de defectos?</h3>
               <p align="justify">
-                 Texto
+                 Para el Sprint 3 el equipo tiene como enfoque la realización de las pruebas semi automáticas para realizar la detección de defectos y cambios sobre la aplicación.
               </p>
             </li>
             <li><h3>Enfoque</h3>
@@ -29,10 +29,10 @@
             </li>
             <li><h3>Contexto de uso</h3>
               <p align="justify">
-                  Texto
+                  La aplicación es usada por dos tipos de usuario: el usuario administrativo y el cliente.
               </p>
               <p align="justify">
-                  Texto
+                  El usuario administrativo tiene la capacidad de creación, administración y seguimiento de productos. Por otra parte, el cliente puede realizar la adquisición, compra y pago de los artículos del carrito de compras.
               </p>
             </li>
         </ul>
