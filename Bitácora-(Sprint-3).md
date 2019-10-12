@@ -2,7 +2,12 @@
 <span><b><u>Tiempo invertido por integrante:</u></b> 4 horas</span>
 <p> A continuación se listan las actividades realizadas en esta semana: </p>
 <ul>
-    <li></li>
+    <li>Se realizaron los ajustes solicitados, de acuerdo a la </li>
+        <ul>
+            <li></li>
+            <li></li>
+        </ul>
+    <li>Se modificaron los scripts de Cypress para ajustarlos a los requerimientos</li>
     <li></li>
     <li></li>
     <li></li>
@@ -11,18 +16,18 @@
 <span><b><u>Tiempo invertido por integrante:</u></b> 4 horas</span>
 <p> A continuación se listan las actividades realizadas en esta semana: </p>
 <ul>
-    <li></li>
+    <li>Se crearon los scripts para las pruebas de VRT</li>
         <ul>
             <li></li>
             <li></li>
         </ul>
-    <li><b></li>
+    <li>Se avanzó en la creación del frontend de la solución para poder subir los archivos de los scripts</li>
+    <li>Se crearon los workers</li>
     <li> 
         <ul>
             <li></li>
             <li></li>
         </ul>    
-        <p>
-    </p>
+        <p></p>
     </li>
 </ul>
