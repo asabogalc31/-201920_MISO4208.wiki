@@ -1,7 +1,7 @@
 <ul>
     <li><h2>Descripción</h2>
        <p align="justify">
-          Texto 
+          PrestaShop es una aplicación web de comercio electrónico de código abierto, comprometida a proporcionar la mejor experiencia de carrito de compras tanto para comerciantes como para clientes. Está escrito en PHP, es altamente personalizable, admite todos los principales servicios de pago, está traducido a muchos idiomas y está localizado para muchos países, tiene un diseño totalmente receptivo,etc. 
        </p>
     </li>
     <li><h2>Contexto de ejecución</h2>
