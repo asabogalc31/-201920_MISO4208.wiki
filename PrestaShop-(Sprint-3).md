@@ -39,9 +39,8 @@
     </li>
     <li><h2>Objetivos del proceso de pruebas</h2>
         <ul>
-            <li>Detectar defectos del producto a través de la realización de random testing.</li>
-            <li>Detectar errores del producto a través de la realización de rippers.</li>
-            <li>Detectar cambios del producto a través de la realización de VRT.</li>
+            <li>Detectar defectos del producto a través de la realización de pruebas E2E.</li>
+            <li>Detectar defectos del producto a través de la realización de pruebas BDT.</li>
         </ul>
     </li>
     <li><h2>Version software de pruebas</h2>
@@ -55,8 +54,7 @@
         <ul>
             <li>Administrativos
                <ul>
-                   <li>Detectar cambios de GUI.</li>
-                   <li>Creación de artículos de la tienda</li>
+                   <li>Ver la tienda desde la administración del sitio</li>
                </ul>
             </li>
             <li>Usuarios
@@ -65,14 +63,13 @@
                    <li>Usuarios crean cuentas y pueden comprar uno o más items</li>
                    <li>Eliminar productos del carrito.</li>
                    <li>Validar el valor de compra de cada item del carrito.</li>
-                   <li>Detectar cambios de GUI.</li>
                </ul>
             </li>
         </ul>
     </li>
     <li><h2>Tipos y niveles de pruebas</h2>
         <ul>
-            <li><b>Tipo de prueba:</b> Ripper Testing, VRT, BDT</li>
+            <li><b>Tipo de prueba:</b> pruebas E2E y BDT</li>
             <li><b>Nivel de prueba:</b> Pruebas de sistema</li>
         </ul>
     </li>
