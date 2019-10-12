@@ -22,11 +22,7 @@
         </ul>
     <li>Se avanzó en la creación del frontend de la solución para poder subir los archivos de los scripts</li>
     <li>Se crearon los workers para la ejecucíon de las pruebas. Cada uno está configurado con 1 core y .75GB de memoria.</li>
-    <li> 
-        <ul>
-            <li></li>
-            <li></li>
-        </ul>    
-        <p></p>
+    <li>Se creó una cuenta de Amazon Web Services para usar el servicio de Device Farm que allí se ofrece (1000 minutos de pruebas gratis). Se creó un proyecto para las pruebas tanto de GnuCash como de Loop Habit Tracker:
+        <img src ="https://github.com/asabogalc31/-201920_MISO4208/blob/master/Images/Bitacora/Sprint 3/device-farm.PNG">
     </li>
 </ul>
