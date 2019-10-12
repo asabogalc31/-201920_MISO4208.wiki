@@ -62,7 +62,7 @@ La aplicación está dirigida a personas que  desean crear buenos hábitos y qui
 
 Custom steps implementados para estas pruebas
 
-´´´ruby
+```ruby
 Given /^I start the app the first time$/ do
     #Touch on next of the first screen
     touch("android.support.v7.widget.AppCompatImageButton id:'next'")
@@ -86,7 +86,7 @@ end
 And /^I wait 1 second$/ do
     sleep 1
 end
-´´´
+```
 
 Monkey Testing
 
