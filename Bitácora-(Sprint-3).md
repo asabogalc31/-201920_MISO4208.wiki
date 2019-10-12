@@ -28,7 +28,8 @@
         <br/>
         Se configuró un test cargando el apk correspondiente (en este caso GnuCash) y eligiendo una pequeña pool de solo dos dispositivos (Samsung Galaxy S6 con Android 6.0 y Pixel 2 con Android 8.0).
 
-        Después de varios intentos con errores de parseo que no eran detectados localmente, se logró que AWS leyera los scripts de Calabash y ejecutara las pruebas    
+        Después de varios intentos con errores de parseo que no eran detectados localmente, se logró que AWS leyera los scripts de Calabash y ejecutara las pruebas
+  
         <img src ="https://github.com/asabogalc31/-201920_MISO4208/blob/master/Images/Bitacora/Sprint 3/device-farm-tests.png">
     </li>
 </ul>
