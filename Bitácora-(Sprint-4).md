@@ -27,5 +27,6 @@
         <li>BDT para sitio web</li>
         <li>Monkey con Calabash para aplicaciones móviles con conexión a granja de AWS</li>
         <li>E2E con Calabash para aplicaciones móviles con conexión a granja de AWS</li>
+        <li>Transición de estados de una prueba</li>
     </ul>
 </ul>
