@@ -74,7 +74,7 @@ Create accounts and subaccounts:
 | Create a subaccount and add it to favorite                            |  :heavy_check_mark: |
  </li>
 <li><h2>Resultados</h2>
-
+No se detectaron errores en las pruebas. 
 </li>
     <li><h2>Tipos y niveles de pruebas</h2>
         <ul>
