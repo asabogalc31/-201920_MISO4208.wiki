@@ -15,7 +15,7 @@
     <li>Finalización del desarrollo del monkey con la herramienta Calabash para las aplicaciones GNUCash y Loop Habit Tracker</li>
 </ul>
 <h1>2 Noviembre</h1>
-<span><b><u>Tiempo invertido por integrante:</u></b> --- horas</span>
+<span><b><u>Tiempo invertido por integrante:</u></b> 4 horas</span>
 <p> A continuación se listan las actividades realizadas en esta semana: </p>
 <ul>
     <li>Ajustes en front de la retroalimentación de sprint 3</li>
