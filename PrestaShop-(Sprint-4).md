@@ -9,12 +9,12 @@
             <li><h3>Presupuesto de pruebas</h3>
                 <ul>
                     <li>2 Maquinas virtuales</li>
-                    <li></li>
+                    <li>20 horas equivalentes al tiempo de tres integrantes del grupo</li>
                 </ul>
             </li>
             <li><h3>Tiempo disponible para pruebas</h3>
               <p align="justify">
-                 Deleteme
+                 20 horas equivalentes al 55.5% del tiempo total disponible (12 horas) por persona, para el desarrollo de las pruebas de esta aplicación en el Sprint 4.
               </p>
             </li>
             <li><h3>¿Cobertura o densidad de defectos?</h3>
@@ -46,15 +46,14 @@
     <li><h2>Version software de pruebas</h2>
         <ul>
             <li>Prestashop 1.7.7</li>
-            <li>CypressIO 3.4.1</li>
-            <li>Puppeteer 1.20.0</li>
         </ul>
     </li>
     <li><h2>Funcionalidades a probar</h2>
         <ul>
             <li>Administrativos
                <ul>
-                   <li>Ver la tienda desde la administración del sitio</li>
+                   <li>Creación de un producto</li>
+                   <li>Eliminación de un producto</li>
                </ul>
             </li>
             <li>Usuarios
@@ -69,7 +68,7 @@
     </li>
     <li><h2>Tipos y niveles de pruebas</h2>
         <ul>
-            <li><b>Tipo de prueba:</b> pruebas E2E y BDT</li>
+            <li><b>Tipo de prueba:</b> Pruebas E2E y BDT</li>
             <li><b>Nivel de prueba:</b> Pruebas de sistema</li>
         </ul>
     </li>
