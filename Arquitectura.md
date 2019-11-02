@@ -23,6 +23,6 @@
     </li>
     <li>
        <h3>Diagrama Entidad/Relación</h3>
-        <img src="https://bit.ly/2NByWG6">
+        <img src="https://github.com/asabogalc31/-201920_MISO4208/blob/master/Images/Arquitectura/ER_Diagram.PNG">
     </li>
 </ul>
