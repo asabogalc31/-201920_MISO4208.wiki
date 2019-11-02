@@ -11,7 +11,7 @@
                     <li>Device Farm AWS con 1000 minutos de prueba gratis.</li>
                     <li>1 máquina en Azure con base de datos Sql Server.</li>
                     <li>Samsung Galaxy S9 Android 9.0</li>
-                    <li>13.3 horas por dos integrantes del grupo</li>
+                    <li>14 horas por tres integrantes del grupo</li>
                 </ul>
             </li>
             <li><h3>Tiempo disponible para pruebas</h3>
