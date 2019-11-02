@@ -1,7 +1,7 @@
 <ul>
     <li><h2>Descripción</h2>
        <p align="justify">
-          Loop es una aplicación móvil que ayuda al usuario a crear y mantener buenos hábitos, permitiéndole alcanzar sus objetivos a largo plazo. Los gráficos y estadísticas detallados le muestran cómo sus hábitos mejoraron con el tiempo.
+          Loop Habit Tracker es una aplicación móvil que ayuda al usuario a crear y mantener buenos hábitos, permitiéndole alcanzar sus objetivos a largo plazo. Los gráficos y estadísticas detallados le muestran cómo sus hábitos mejoraron con el tiempo.
        </p>
     </li>
     <li><h2>Contexto de ejecución</h2>
