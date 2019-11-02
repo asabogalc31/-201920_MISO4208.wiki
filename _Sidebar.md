@@ -47,10 +47,10 @@
     </li>
     <li><a href="https://bit.ly/2N6bv8W">Sprint 4</a>
         <ol>
-             <li><a href="">Bitácora</a></li>
-             <li><a href="">Estrategia de pruebas</a>
+             <li><a href="https://bit.ly/2PLljXP">Bitácora</a></li>
+             <li><a href="https://bit.ly/2WyF0TU">Estrategia de pruebas</a>
                 <ul>
-                    <li><a href="">PrestaShop</a></li>
+                    <li><a href="https://bit.ly/2NbSmTb">PrestaShop</a></li>
                     <li><a href="">GNUCash</a></li>
                     <li><a href="">Loop Habit Tracker</a></li>
                 </ul>
