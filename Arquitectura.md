@@ -21,4 +21,8 @@
         <p align="justify">El proceso inicia cuando se realiza la creación de una solicitud de pruebas, esta solicitud ingresa a un monitor de la cola en donde espera la consulta por parte del dispatcher. Este último, se encarga de tomar la información de la solicitud y asigna la tarea a un worker especializado en la ejecución de dicho tipo de prueba. Cuando hablamos de la información que se encola en una solicitud, esperamos tener al menos la siguiente información: el tipo de prueba, la ubicación del script y el nombre de la herramienta con la que se va a ejecutar el script. </p>
 	<p align="justify">Cada worker que opera tiene asignada una herramienta en la cual se especializa para ejecutar las pruebas. Una vez se ha realizado el proceso de ejecución, la herramienta devolverá la información del resultado de ejecución, y un reporteador se encargará de procesar y presentar los resultados en un archivo formateado y este se almacenará en un repositorio de documentos para ser accedido las veces que sean requeridas por el usuario.</p>	
     </li>
+    <li>
+       <h3>Diagrama Entidad/Relación</h3>
+        <img src="https://bit.ly/2NByWG6">
+    </li>
 </ul>
