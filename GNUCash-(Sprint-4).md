@@ -47,57 +47,34 @@
         </ul>
     </li>
     <li><h2>Funcionalidades a probar</h2>
- Create habits
+Create and configure an account:
 
 | Escenario                                                           | Resultado |
 | -------------                                                       | ------------- |
-| Create habits with several names                                    |  :heavy_check_mark: |
-| Create a habit and leave the name field empty                       |  :heavy_check_mark: |
-| Create a habit that repeats every day                               |  :heavy_check_mark: |
-| Create a habit that repeats every week                              |  :heavy_check_mark: |
-| Create a habit that repeats two times per week                      |  :heavy_check_mark: |
-| Create a habit that repeats five times per week                     |  :heavy_check_mark: |
-| Create a habit of number type with several names                    |  :heavy_check_mark: |
-| Create a habit of number type and leave the name field empty        |  :heavy_check_mark: |
+| Create an app account and enable the crash report sending           |  :heavy_check_mark: |
+| Create an app account and disable the crash report sending          |  :heavy_check_mark: |
+| Create an app account and create the default finance accounts       |  :heavy_check_mark: |
+| Create an app account without creating the default finance accounts |  :heavy_check_mark: |
 
-Custom steps implementados para estas pruebas
+Create accounts and subaccounts:
 
-```ruby
-Given /^I start the app the first time$/ do
-    #Touch on next of the first screen
-    touch("android.support.v7.widget.AppCompatImageButton id:'next'")
-    #Touch on next of the second screen
-    touch("android.support.v7.widget.AppCompatImageButton id:'next'")    
-    touch("android.support.v7.widget.AppCompatImageButton id:'done'")
-end
-
-Then /^I enter "([^\"]*)" into input "([^\"]*)"$/ do |text, id|
-    enter_text("android.support.v7.widget.AppCompatEditText id:'#{id}'", "#{text}")    
-end
-
-Then /^I enter "([^\"]*)" into input unit$/ do |text|
-    enter_text("org.isoron.uhabits.activities.habits.edit.views.ExampleEditText id:'tvUnit'", "#{text}")    
-end
-
-And /^I wait (\d+) seconds$/ do |value|
-    sleep value
-end
-
-And /^I wait 1 second$/ do
-    sleep 1
-end
-```
-
-Monkey Testing
-
-Se implementó una prueba con 200000 eventos sobre GNUCash con la siguiente instrucción:
-
-```adb shell monkey -p org.gnucash.android --ignore-crashes --throttle 100 -v --pct-syskeys 0 200000 > log.txt```
-
-A continuaciòn se explica lo que hacen los parámetros usados.  Ignore crashes, permite que a pesar de que haya un crash el monkey no se detenga y siga generando eventos sobre la aplicación, que vuelve a correr después del crash. De esta forma se ejecutan la totalidad de eventos.  El parámetro Throttle permite fijar el tiempo entre evento (en este caso 100 ms). Pct syskeys disminuye la probabilidad de que el monkey ejecute eventos sobre el sistema. De todos modos ponerlo en su valor mínimo no detuvo del todo ese tipo de eventos por lo que finalmente lo que se hizo fue fijar la pantalla (screen pinning), para evitar eventos sobre opciones del dispositivo (WiFi, Bluetooth...) y hacer que se lleven a cabo solo sobre la app.
-    </li>
+| Escenario                                                             | Resultado |
+| -------------                                                         | ------------- |
+| Create an account with several names and descriptions (outline data)  |  :heavy_check_mark: |
+| Create an account with an empty name                                  |  :heavy_check_mark: |
+| Create an account with an empty description                           |  :heavy_check_mark: |
+| Create an account without select the placeholder account checkbox     |  :heavy_check_mark: |
+| Create an account and select the placeholder account checkbox         |  :heavy_check_mark: |
+| Create an account and add it to favorites                             |  :heavy_check_mark: |
+| Create a subaccount with several names and descriptions (outline data)|  :heavy_check_mark: |
+| Create a subaccount with an empty name                                |  :heavy_check_mark: |
+| Create a subaccount with an empty description                         |  :heavy_check_mark: |
+| Create a subaccount without select the placeholder account checkbox   |  :heavy_check_mark: |
+| Create a subaccount and select the placeholder account checkbox       |  :heavy_check_mark: |
+| Create a subaccount and add it to favorite                            |  :heavy_check_mark: |
+ </li>
 <li><h2>Resultados</h2>
-  No se detectaron errores en ambas pruebas.
+
 </li>
     <li><h2>Tipos y niveles de pruebas</h2>
         <ul>
