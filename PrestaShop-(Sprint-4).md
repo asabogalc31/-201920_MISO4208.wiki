@@ -14,7 +14,7 @@
             </li>
             <li><h3>Tiempo disponible para pruebas</h3>
               <p align="justify">
-                 
+                 Deleteme
               </p>
             </li>
             <li><h3>¿Cobertura o densidad de defectos?</h3>
