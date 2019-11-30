@@ -16,7 +16,7 @@
             </li>
             <li><h3>Tiempo disponible para pruebas</h3>
               <p align="justify">
-               X horas equivalentes al X% del tiempo total disponible (12 horas) por persona, para el desarrollo de las pruebas de esta aplicación en el Sprint 5.
+               10 horas equivalentes al tiempo total disponible por persona, para el desarrollo de las pruebas de esta aplicación en el Sprint 5.
               </p>
             </li>
             <li><h3>¿Cobertura o densidad de defectos?</h3>
