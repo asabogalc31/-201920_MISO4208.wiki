@@ -19,7 +19,7 @@
         <h3>Diagrama Arquitectura de Componentes</h3>
         <img src="https://bit.ly/2kvEVBZ">
         <p align="justify">El proceso inicia cuando se realiza la creación de una solicitud de pruebas a través de una estrategia de pruebas, esta solicitud es asignada a la cola correspondiente al tipo de prueba en donde se espera que el worker obtenga el siguiente mensaje de la cola. Este último, se encarga de tomar la información de la solicitud y ejecuta el script de prueba. Cuando hablamos de la información que se encola en una solicitud, esperamos tener al menos la siguiente información: </p>
-<p align="justify">{
+<pre><code>{
 	"Estrategia_ID": 1,
 	"Nombre": "Estrategia 1",
 	"Estado": {
@@ -50,7 +50,7 @@
 			}
 		}
 	]
-}</p>
+}</code></pre>
 	<p align="justify">Cada worker que opera tiene asignada una herramienta en la cual se especializa para ejecutar las pruebas. Una vez se ha realizado el proceso de ejecución, la herramienta devolverá la información del resultado de ejecución, y un reporteador se encargará de procesar y presentar los resultados en un archivo formateado y este se almacenará en un historial de ejecuciones para que pueda ser accedido las veces que sean requeridas por el usuario.</p>	
     </li>
     <li>
