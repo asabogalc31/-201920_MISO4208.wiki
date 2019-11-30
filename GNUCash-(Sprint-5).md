@@ -27,7 +27,7 @@
             </li>
             <li><h3>Enfoque</h3>
               <p align="justify">
-                 Para el Sprint 4 el equipo tiene como enfoque la realización de las pruebas semi automáticas para realizar la detección de defectos sobre la aplicación.
+                 Para el Sprint 5 el equipo tiene como enfoque la realización de las pruebas semi automáticas para realizar la detección de defectos sobre la aplicación.
               </p>
             </li>
             <li><h3>Contexto de uso</h3>
