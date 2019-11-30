@@ -9,7 +9,8 @@
             <li><h3>Presupuesto de pruebas</h3>
                 <ul>
                     <li>Device Farm AWS con 1000 minutos de prueba gratis.</li>
-                    <li>1 máquina en Azure con base de datos Sql Server.</li>
+                    <li>1 máquina física</li>
+                    <li>1 PaaS (Base de datos SQL en Azure)</li>
                     <li>Samsung Galaxy S9 Android 9.0</li>
                     <li>X horas por tres integrantes del grupo</li>
                 </ul>
