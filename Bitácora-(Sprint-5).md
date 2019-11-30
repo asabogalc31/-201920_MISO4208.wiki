@@ -29,4 +29,6 @@
     <li>Identificación de la estructura de datos de entrada para BDT en JSON (Mockaroo)</li>
     <li>Worker para E2E</li>
     <li>Conexión entre la cola y los workers BDT, E2E y Random</li>
+    <li>Separar la inserción de aplicación de la versión</li>
+    <li>En estrategia mostrar la versión de la aplicación no modificable (Datos precargados)</li>
 </ul>
