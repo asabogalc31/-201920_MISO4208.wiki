@@ -8,13 +8,13 @@
         <ul>
             <li><h3>Presupuesto de pruebas</h3>
                 <ul>
-                    <li>1 Máquina física y 1 PaaS (Base de datos SQL)</li>
-                    <li>X horas equivalentes al tiempo de tres integrantes del grupo</li>
+                    <li>1 Máquina física y 1 PaaS (Base de datos SQL en Azure)</li>
+                    <li>16 horas equivalentes al tiempo de dos integrantes del grupo</li>
                 </ul>
             </li>
             <li><h3>Tiempo disponible para pruebas</h3>
               <p align="justify">
-                 X horas equivalentes al X% del tiempo total disponible (12 horas) por persona, para el desarrollo de las pruebas de esta aplicación en el Sprint 5.
+                 16 horas equivalentes al tiempo total disponible por persona, para el desarrollo de las pruebas de esta aplicación en el Sprint 5.
               </p>
             </li>
             <li><h3>¿Cobertura o densidad de defectos?</h3>
