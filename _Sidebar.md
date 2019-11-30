@@ -59,7 +59,7 @@
     </li>
     <li><a href="https://bit.ly/2R1CtAO">Sprint 5</a>
         <ol>
-             <li><a href="">Bitácora</a></li>
+             <li><a href="https://bit.ly/37NawCS">Bitácora</a></li>
              <li><a href="">Estrategia de pruebas</a>
                 <ul>
                     <li><a href="">PrestaShop</a></li>
