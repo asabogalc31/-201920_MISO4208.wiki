@@ -11,9 +11,9 @@
 <h1>Diseño del sistema</h1>
 <ul>
     <li><h3>Diagrama Arquitectura de Hardware</h3>
-        <img src="https://bit.ly/2Dx0Luy">
+        <img src="https://bit.ly/2OCJLcV">
         <p align="justify">El sistema que se pretende desarrollar para la solicitud de ejecución de pruebas, va a ser una aplicación web, la cual hace uso de una base datos que está alojada en Azure y donde se va a persistir la información de los requerimientos. Así mismo, se va a tener un repositorio para los scripts de pruebas a ejecutar; este último, debe tener conexión con el web server en donde se encuentra alojado el sitio.</p>
-        <p align="justify">El web server tendrá una conexión a un monitor que se encargará de enviar a una cola de peticiones, los requerimientos de ejecución de pruebas que se soliciten. De igual manera, se establece una conexión entre la cola y un dispatcher que se encargará de desplegar las instancias donde se realizarán las pruebas.</p>
+        <p align="justify">El web server tendrá una conexión a la colas de RabbitMQ (Una por cada tipo de prueba) en donde enviará el mensaje de la solicitud. Dicho mensaje será accedido por el worker que tiene la responsabilidad de atender las solicitudes del tipo de prueba. Una vez atendido el mensaje, el worker realizará la preparación del ambiente para la posterior ejecución del script.</p>
     </li>
     <li>
         <h3>Diagrama Arquitectura de Componentes</h3>
